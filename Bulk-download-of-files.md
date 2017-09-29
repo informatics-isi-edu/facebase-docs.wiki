@@ -7,7 +7,7 @@ You can get your cookies with any browser, but here we give instructions in Goog
 1. Using Chrome, go to www.facebase.org
 2. Navigate to one of the FaceBase "Data Browser" pages
 3. Log in
-4. This will take you through the OAuth login flow and return to www.facebase.org site
+4. This will take you through the OAuth login flow and return to the www.facebase.org site
 5. Open Chrome's "Developer Tools" (follow the menubar: View -> Developer -> Developer Tools)
 6. In Developer Tools, find and copy the cookie
     1. open the Application tab
@@ -19,6 +19,6 @@ You can get your cookies with any browser, but here we give instructions in Goog
 
 **Step 2:** Pass the cookie during your cURL request to access files.
 
-Example of using cURL to download a file from the FaceBase object store using a passed in cookie.
+Example of using cURL to download a file from the FaceBase object store using a cookie for authentication.
 
 `curl -b 'webauthn=Byp9SWNA8eOMeUanOdhEksMs' 'https://www.facebase.org/hatrac/facebase/data/fb2/FB00000806.2/e11.5_mx_H3K27me3.N.tr_fastqc.zip' > 'e11.5_mx_H3K27me3.N.tr_fastqc.zip'`

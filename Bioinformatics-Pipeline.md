@@ -1,4 +1,27 @@
-Gene set and genome reference preferences by project:
+
+## Minimum Metadata Requirements
+
+### ChIP-Seq Minimum Requirements
+
+|  **Information** | **Format** |
+|  :------ | :------ |
+|  Pair-end / Single end | PE/SE |
+|  Histone / Transcription factor | Histone/TF |
+|  Replicate grouping | Sample/Datasetnaming scheme that clearly identifies which replicates go together, e.g. “…_Rep1, …Rep2,etc” |
+|  ChIP/ input grouping | Sample/Datasetnaming scheme that clearly identifies which input to use with whatChIPdataset. Needs some thought, since same input may be used for multipleChIPsamples |
+|  Reference genome | e.g. mm10,hg19 |
+
+### RNA-Seq Minimum Requirements
+
+|  **Information** | **Format** |
+|  :------ | :------ |
+|  Pair-end / Single end | PE/SE |
+|  Strandedness | Stranded / non-stranded (DON’Tneed to know priming method). Do we have small RNA data? If so, need to explore if there is a dedicated pipeline for that. |
+|  Replicate grouping | Sample/Datasetnaming scheme that clearly identifies which replicates go together, e.g. “…_Rep1, …Rep2,etc” |
+|  Reference genome | e.g. mm10,hg19 |
+|  Reference gene set | e.g.RefSeq, UCSCKnownGenesetc. |
+
+### Gene set and genome reference preferences by project:
 
 |  **Project** | **Reference Gene Set** | **Reference Genome Version** | **Notes** |
 |  ------ | ------ | ------ | ------ |

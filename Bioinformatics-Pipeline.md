@@ -34,3 +34,4 @@ Axel Visel's lab will process all chip-seq and rna-seq data in FaceBase through 
 |  Williams/Hooper/Jones | ensembl gene model<br/> | mm10 genome<br/> | But Jabs/Holmes/van Bakel preferences are fine |
 |  Visel | GENCODE<br/> | mouse: mm10, human: hg19<br/><br/> |  |
 |  Wysocka/Selleri | gencode24<br/> | GRCh38 aka hg38<br/> |  |
+|  Yang | mouse: Gencode M10 and later (depends on the time when the data set was analyzed), human: Gencode 22 and later. <br/> | mouse: mm10, human: hg38<br/> |  |

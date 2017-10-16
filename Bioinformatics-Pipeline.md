@@ -1,4 +1,9 @@
 
+
+Axel Visel's lab will process all chip-seq and rna-seq data in FaceBase through the ENCODE pipelines on dnaNExus.
+
+**Currently:** Running a pilot project with sample data to get specific output and metadata needed.
+
 ## Minimum Metadata Requirements
 
 ### ChIP-Seq Minimum Requirements

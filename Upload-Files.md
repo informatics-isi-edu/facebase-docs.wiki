@@ -3,6 +3,7 @@ Upload files to the FaceBase site. The FaceBase site is based on a data manageme
 ## Prerequisites
 
 1. Go to the [Deriva-Upload releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
+    - Development snapshots area available [here](http://buildbot.isrd.isi.edu/~buildbot/deriva_qt/)
 2. Download the latest `DERIVA-Upload-x.y.z.zip` file for your platform (Windows or macOS).
 3. Unzip the zip file.
 4. Copy the application to your file system:

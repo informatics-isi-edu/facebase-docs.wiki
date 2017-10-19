@@ -64,6 +64,6 @@ Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 ## Get Started
 
 To submit new data, follow these instructions.
-1. [Create a Dataset](../Create-a-Dataset)
-2. [Upload Files](../Upload-Files)
+1. [Create a Dataset](https://github.com/informatics-isi-edu/facebase-curation/wiki/Create-a-Dataset)
+2. [Upload Files](https://github.com/informatics-isi-edu/facebase-curation/wiki/Upload-Files)
 3. Describe Samples and Assays (_coming soon_)

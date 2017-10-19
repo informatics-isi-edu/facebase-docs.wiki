@@ -63,4 +63,7 @@ Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 
 ## Get Started
 
-To submit new data, follow these [instructions]().
+To submit new data, follow these instructions.
+1. [Create a Dataset](../Create-a-Dataset)
+2. [Upload Files](../Upload-Files)
+3. Describe Samples and Assays (_coming soon_)

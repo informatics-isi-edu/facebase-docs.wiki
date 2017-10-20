@@ -33,7 +33,7 @@ If you are submitting data to FaceBase, we recommend that you begin by reviewing
 
 [[images/facebase-erd-small.jpeg]]
 
-![image](images/facebase-erd-small.jpeg){width="100"}
+![image](images/facebase-erd-small.jpeg){:height="36px" width="36px"}
 
 
 Key concepts and relationships:

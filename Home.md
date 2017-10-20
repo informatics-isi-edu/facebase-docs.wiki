@@ -43,6 +43,7 @@ Key concepts and relationships:
 - Assay: represents a general bioinformatics assay (sometimes called an analyte assay). It is intended to broadly cover RNA-seq, ChIP-seq, Microarray, and other closely related assay types. There may be many assays per sample.
 - Enhancer (Assay): represents an enhancer reporter assay.
 - Imaging (Assay): represents imaging assays, including CT and microscopy.
+- Clinical (Assay): represents clinical assays.
 
 Files in FaceBase fall into the following categories and each have a metadata table in the database to represent them:
 

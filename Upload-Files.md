@@ -1,5 +1,9 @@
 Upload files to the FaceBase site. The FaceBase site is based on a data management framework called DERIVA. You normally won't be aware of that, but in this step you will need to get the "DERIVA-Upload" client tool.
 
+**IMPORTANT: DO NOT UPLOAD HUMAN SUBJECTS DATA**
+
+Human subjects data are uploaded to FaceBase using a more secure method. Please contact [FaceBase Help](mailto:help@facebase.org) for more information.
+
 ## Prerequisites
 
 1. Go to the [Deriva-Upload releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).

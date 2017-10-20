@@ -31,7 +31,7 @@ FaceBase data should be the product of or useful for craniofacial research. We c
 
 If you are submitting data to FaceBase, we recommend that you begin by reviewing our data model.
 
-![ERD](/images/facebase-erd-small.jpeg){width="250"}
+[[./images/facebase-erd-small.jpeg]]
 
 Key concepts and relationships:
 

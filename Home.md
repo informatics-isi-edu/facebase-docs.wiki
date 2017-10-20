@@ -33,9 +33,6 @@ If you are submitting data to FaceBase, we recommend that you begin by reviewing
 
 [[images/facebase-erd-small.jpeg]]
 
-![image](images/facebase-erd-small.jpeg){:height="36px" width="36px"}
-
-
 Key concepts and relationships:
 
 - Project: represents a research project (e.g., a Spoke project, R01 investigation, etc.)

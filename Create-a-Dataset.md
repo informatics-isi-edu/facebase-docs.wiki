@@ -1,3 +1,7 @@
+Create a dataset record and add tags.
+
+## Create the dataset record
+
 Begin your data submission by creating a Dataset record.
 
 1. Go the the [FaceBase](www.facebase.org) site.
@@ -11,3 +15,28 @@ Begin your data submission by creating a Dataset record.
 7. Pick a Thumbnail. Most users will first upload a thumbnail.
 8. Click Submit (upper right hand of the form)
 9. On the confirmation page, note your Accession number as this will be required for the following steps.
+
+## Add tags
+
+Now that you have added a new Dataset record, you should be back on the display
+page for the new Dataset. Since you are logged in as a `facebase-writer` you will
+see many categories of related records. These related records will start off empty
+for your new dataset.
+
+At a minimum, please add tags for the following categories:
+- Experiment Type
+- Organism
+
+In addition, we recommend browsing the complete set of categories for which you
+may add other tags. These will improve the findability of your data.
+
+For each category, add tags using the following procedure:
+1. Scroll down the Dataset record page to the category.
+2. Click the "Add" link on the right hand side of the category heading.
+3. A modal dialog window will open and overlay the page.
+4. Scroll through the list and/or search for terms, and note that pagination buttons
+   (previous/next) may be found at the bottom of the modal window.
+5. Check the checkbox next to each term that applies to your dataset.
+6. Click submit.
+7. Confirm that your tags appear on the dataset page. If you do not see the tags
+   that you just added, refresh your browser page.

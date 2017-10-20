@@ -33,7 +33,7 @@ previously and associated with your project.
 ### Install DERIVA-Upload
 
 1. Go to the [Deriva-Upload releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
-    - Development snapshots area available [here](http://buildbot.isrd.isi.edu/~buildbot/deriva_qt/)
+    - Development snapshots area available [here](http://buildbot.isrd.isi.edu/~buildbot/deriva-qt/)
 2. Download the latest `DERIVA-Upload-x.y.z.zip` file for your platform (Windows or macOS).
 3. Unzip the zip file.
 4. Copy the application to your file system:
@@ -130,7 +130,7 @@ virtualenv of some form.
 If there are any errors, they should be reported in the status panel beneath the
 file listing panel.
 
-**Important**: You will need to leave this application open until your are finished
+**Important**: You will need to leave this application open until you are finished
 transferring files.
 
 When you are finished transferring your files, click "Logout" and exit the
@@ -140,7 +140,7 @@ application.
 
 From the command-line of your host, you will run a command like this:
 ```
-$ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<FB accession DIR>
+$ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset accession number>
 ```
 
 ## Review your uploaded files

@@ -20,7 +20,7 @@ subdirectory it finds them in. Please organize your files as follows:
     thumbnails/
         jpeg, jpg, or png files...
     tracks/
-        bw, or bb files...
+        bw, bb, or bed files...
     meshes/
         obj.gz files...
 ```
@@ -111,7 +111,7 @@ virtualenv of some form.
     deriva-upload-cli --help
     ```
 
-### Establish a bearer token
+### Establish an authentication (i.e., bearer) token
 
 1. Open the DERIVA-Auth application
 2. First time use:
@@ -121,7 +121,7 @@ virtualenv of some form.
     - Ensure that the "Server:" field indicates `www.facebase.org`
     - Click Login
 3. Follow the prompts in the main panel to login
-4. Get bearer token:
+4. Copy the "bearer" token:
     - Click "Show Token"
     - Click "Show Details..."
     - Copy the token

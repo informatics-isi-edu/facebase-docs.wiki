@@ -51,7 +51,7 @@ Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 
 ### Prerequisite for submitting data
 
-1. You should be a member of a project listed in our [project directory](https://www.facebase.org/data/recordset/#1/isa:project). 
+1. You should be a member of a project listed in our [project directory](https://www.facebase.org/data/recordset/#1/isa:project).
 2. You should have a FaceBase user account.
 3. You should be a member of the `facebase-writers` group. If you are not, contact us.
 
@@ -60,4 +60,4 @@ Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 To submit new data, follow these instructions.
 1. [Create a Dataset](./Create-a-Dataset)
 2. [Upload Files](./Upload-Files)
-3. Describe Samples and Assays (_coming soon_)
+3. [Describe Samples and Assays](./Describe-Samples-and-Assays)

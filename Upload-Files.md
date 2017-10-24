@@ -28,26 +28,50 @@ subdirectory it finds them in. Please organize your files as follows:
 The `dataset accession number` must be a valid Dataset Accession Number, created
 previously and associated with your project.
 
-## Upload your files with an interactive application
+## Install DERIVA client tools
 
-### Install DERIVA-Upload
+We support both an interactive client (GUI) and a command-line client (CLI). There are 
+binary packages for Windows and macOS and procedures for installing from source for other
+platforms.
 
-1. Go to the [Deriva-Upload releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
-    - Development snapshots area available [here](http://buildbot.isrd.isi.edu/~buildbot/deriva-qt/)
+### Installing from binaries
+
+1. Go to the [deriva-qt releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
+    - Or get the [latest development snapshot](http://buildbot.isrd.isi.edu/~buildbot/deriva-qt/)
 2. Download the latest `DERIVA-Upload-x.y.z.zip` file for your platform (Windows or macOS).
+    - If you plan to use the command-line interface for uploading files from a remote host, you
+      should instead download the `DERIVA-Auth-x.y.z.zip` to your desktop or laptop.
 3. Unzip the zip file.
 4. Copy the application to your file system:
-    - On Windows, drag the `.exe` file to some location (e.g., your desktop or documents folder)
+    - On Windows, drag the ".exe" file to some location (e.g., your desktop or documents folder)
     - On Mac, drag the app file to some location (e.g., applications folder under your home directory)
 
 Mac users: macOS generally prevents applications from opening that were not
-installed from the Apple App Store or from "signed developers." To open the upload
-application, find it in the Mac Finder, _right-click_ on it, and open. If prompted,
+downloaded from the Apple App Store or from 'signed developers'. To open the
+application, find it in the Mac Finder, _right-click_ on it, and click 'open'. If prompted,
 confirm that you want to open the application.
 
-### Using DERIVA-Upload
+### Installing from source
+
+All other users may install the tools from source. We recommend installing these tools in a virtual environment of some form. The graphical interface depends on **Python 3**.
+
+1. Activate your virtual env.
+    ```
+    $ source activate <your virtenv>
+    ```
+2. Install `deriva-py` from source.
+    ```
+    $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
+    ```
+3. Install `deriva-qt` from source (you can skip this step on a remote or headless host).
+    ```
+    $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
+    ```
+
+## Upload your files interactively
 
 1. Open the DERIVA-Upload application
+    If you installed from source, you can run `deriva-upload` from the command-line.
 2. First time use: you will be asked to "Add server configuration now?"
     - Click Yes
     - On the dialog box click Add
@@ -81,39 +105,10 @@ is that the bearer token will expire in 30 minutes if you shutdown the authentic
 agent. For long transfers, keep the authentication agent running on your local
 system while the remote transfer is in progress.
 
-### Install DERIVA-Auth
-
-1. Go to the [Deriva-Auth releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
-    - Development snapshots area available [here](http://buildbot.isrd.isi.edu/~buildbot/deriva-qt/)
-2. Download the latest `DERIVA-Auth-x.y.z.zip` file for your platform (Windows or macOS).
-3. Unzip the zip file.
-4. Copy the application to your file system:
-    - On Windows, drag the `.exe` file to some location (e.g., your desktop or documents folder)
-    - On Mac, drag the app file to some location (e.g., applications folder under your home directory)
-
-Mac users: macOS generally prevents applications from opening that were not installed
-from the Apple App Store or from "signed developers." To open the upload application,
-find it in the Mac Finder, _right-click_ on it, and open. If prompted, confirm that
-you want to open the application.
-
-### Install deriva-upload-cli
-
-You can run these steps however you want, but we recommend running them in a
-virtualenv of some form.
-
-
-1. On your remote server, install deriva-py:
-    ```
-    pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
-    ```
-2. Get familiar with its options:
-    ```
-    deriva-upload-cli --help
-    ```
-
 ### Establish an authentication (i.e., bearer) token
 
 1. Open the DERIVA-Auth application
+    - If you installed from source, you can run `deriva-auth` from the command-line.
 2. First time use:
     - In the "Server:" input box enter `www.facebase.org`
     - Click Add
@@ -138,6 +133,11 @@ application.
 
 ### Using deriva-upload-cli
 
+Get familiar with the CLI options:
+```
+$ deriva-upload-cli --help
+```
+
 From the command-line of your host, you will run a command like this:
 ```
 $ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset accession number>
@@ -148,3 +148,6 @@ $ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset 
 Return to the FaceBase site to your Dataset record. You should now see your
 Files and Thumbnails listed. You will not see the tracks and the 3D meshes just
 yet.
+
+You will need to login to the site to see your files until the dataset "status" has 
+been upgraded to "released".

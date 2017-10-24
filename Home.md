@@ -18,14 +18,7 @@ Currently, FaceBase accepts data from a limited set of data producers, often ref
 
 ### Supported experiment types
 
-FaceBase data should be the product of or useful for craniofacial research. We current support data for these experiment types:
-
-- microCT imaging
-- confocal microscopy
-- enhancer reporter assays
-- RNA-seq assays
-- ChIP-seq assays
-- microarray assays
+FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/data/recordset/#1/isa:experiment_type@sort(term))
 
 ### Data model
 

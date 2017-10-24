@@ -37,7 +37,6 @@ platforms.
 ### Installing from binaries
 
 1. Go to the [deriva-qt releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
-    - Or get the [latest development snapshot](http://buildbot.isrd.isi.edu/~buildbot/deriva-qt/)
 2. Download the latest `DERIVA-Upload-x.y.z.zip` file for your platform (Windows or macOS).
     - If you plan to use the command-line interface for uploading files from a remote host, you
       should instead download the `DERIVA-Auth-x.y.z.zip` to your desktop or laptop.

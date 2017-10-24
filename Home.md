@@ -42,8 +42,8 @@ Files in FaceBase fall into the following categories and each have a metadata ta
 
 - File: catch all for data files of any type that are to be made available for download from the FaceBase site. Accepted formats: any
 - Thumbnail: relatively small, lower fidelity, images (not to be confused with "imaging" data like NiFTI "volumes"). These should be relatively small in file size as they will be loaded on the Web when viewing dataset pages. Accepted formats: JPEG and PNG
-- Track: track files to be displayed online in the JBrowse viewer and available via FaceBase's "track hub" for display in the UCSC Genome Browser. Accepted formats: BigBed (bb), BigWig (bw)
-- Mesh: 3D mesh files for the online 3D model viewer. Accepted formats: OBJ (must be gzipped and given the file extension `obj.gz`)
+- Track: track files to be displayed online in the JBrowse viewer and available via FaceBase's "track hub" for display in the UCSC Genome Browser. Accepted formats: BigBed (bb), BigWig (bw), BED (bed).
+- Mesh: 3D mesh files for the online 3D model viewer. Accepted formats: OBJ (must be gzipped and given the file extension 'obj.gz')
 
 The policy of the NIDCR is that primary and derived research data that are made available on the site may be downloaded only by registered users of the FaceBase site. Most users that have a legitimate research interest in obtaining our data will be granted access (i.e., if you are faculty, student, or staff in a university anywhere in the world you are likely to be granted access; if you are in a commercial company or non-profit research institute you will need to state your research interest we will review your request).
 

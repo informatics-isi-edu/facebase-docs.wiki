@@ -61,3 +61,6 @@ To submit new data, follow these instructions.
 1. [Create a Dataset](./Create-a-Dataset)
 2. [Upload Files](./Upload-Files)
 3. [Describe Samples and Assays](./Describe-Samples-and-Assays)
+
+At present, vocabulary terms are managed by the Hub. If you cannot find a term
+you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).

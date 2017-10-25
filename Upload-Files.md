@@ -2,10 +2,20 @@ Upload files to the FaceBase site. To upload files to FaceBase, you will first
 organize a directory of files, and then use the DERIVA-Upload application to
 perform the file upload
 
+## Human subjects data
+
 **IMPORTANT: DO NOT UPLOAD _HUMAN SUBJECTS_ DATA**
 
 Human subjects data are uploaded to FaceBase using a different procedure. Please
 contact [FaceBase Help](mailto:help@facebase.org) for more information.
+
+## Before you begin
+
+Please contact [FaceBase Help](mailto:help@facebase.org) to let us know
+approximately how much data (GBs) you will be uploading to the site. In general,
+we try to ensure that we have enough storage allocated for new datasets, but
+dataset submissions tend to come in "bursts" so informing us is the best way to
+help us keep sufficient storage available for new data.
 
 ## Organizing your files
 

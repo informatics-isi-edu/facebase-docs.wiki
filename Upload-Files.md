@@ -28,9 +28,13 @@ subdirectory it finds them in. Please organize your files as follows:
 The `dataset accession number` must be a valid Dataset Accession Number, created
 previously and associated with your project.
 
+Here is an example of the directory layout.
+
+[[images/upload-files-organize.jpeg]]
+
 ## Install DERIVA client tools
 
-We support both an interactive client (GUI) and a command-line client (CLI). There are 
+We support both an interactive client (GUI) and a command-line client (CLI). There are
 binary packages for Windows and macOS and procedures for installing from source for other
 platforms.
 
@@ -69,6 +73,8 @@ All other users may install the tools from source. We recommend installing these
 
 ## Upload your files interactively
 
+[[images/upload-files-interactive.jpeg]]
+
 1. Open the DERIVA-Upload application
     If you installed from source, you can run `deriva-upload` from the command-line.
 2. First time use: you will be asked to "Add server configuration now?"
@@ -105,6 +111,8 @@ agent. For long transfers, keep the authentication agent running on your local
 system while the remote transfer is in progress.
 
 ### Establish an authentication (i.e., bearer) token
+
+[[images/upload-files-authtok.jpeg]]
 
 1. Open the DERIVA-Auth application
     - If you installed from source, you can run `deriva-auth` from the command-line.
@@ -145,8 +153,8 @@ $ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset 
 ## Review your uploaded files
 
 Return to the FaceBase site to your Dataset record. You should now see your
-Files and Thumbnails listed. You will not see the tracks and the 3D meshes just
+Files and Thumbnails listed. You will not see the tracks and the meshes just
 yet.
 
-You will need to login to the site to see your files until the dataset "status" has 
+You will need to login to the site to see your files until the dataset "status" has
 been upgraded to "released".

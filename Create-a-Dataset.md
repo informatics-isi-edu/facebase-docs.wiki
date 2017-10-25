@@ -43,3 +43,6 @@ For each category, add tags using the following procedure:
 6. Click submit.
 7. Confirm that your tags appear on the dataset page. If you do not see the tags
    that you just added, refresh your browser page.
+
+Your new dataset record will be in the "pending" status. Learn more about
+[dataset status](./Dataset-Status).

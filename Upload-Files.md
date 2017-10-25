@@ -150,11 +150,12 @@ From the command-line of your host, you will run a command like this:
 $ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset accession number>
 ```
 
-## Review your uploaded files
+## Review and update status
 
 Return to the FaceBase site to your Dataset record. You should now see your
 Files and Thumbnails listed. You will not see the tracks and the meshes just
-yet.
+yet. You will need to login to the site to see your files until the dataset
+"status" has been upgraded to "released".
 
-You will need to login to the site to see your files until the dataset "status" has
-been upgraded to "released".
+When you have reviewed your files, update the [dataset status](./Dataset-Status)
+to "released".

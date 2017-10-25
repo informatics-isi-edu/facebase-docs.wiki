@@ -87,7 +87,8 @@ processed data files.
 1. Go to the Assay record.
 2. Find the Assay Files section and click 'Add'.
     [[images/describe-sample-assay-add-file.jpeg]]
-3. Find the files that belong to this assay.
+3. Find the files that belong to this assay. In this example, we searched on 
+"fastq" to narrow the choices.
     [[images/describe-sample-assay-pick-file.jpeg]]
 4. Check the checkbox next to them.
 5. Click 'Submit Data'.

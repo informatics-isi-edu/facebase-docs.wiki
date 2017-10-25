@@ -4,6 +4,8 @@ Create a dataset record and add tags.
 
 Begin your data submission by creating a Dataset record.
 
+[[images/create-dataset.jpeg]]
+
 1. Go to the [Dataset Create Form](https://www.facebase.org/data/recordedit/#1/isa:dataset)
     - If you are not logged in, you will be redirected through the login flow.
 2. Note that the Accession will be generated on submission of the form.
@@ -28,6 +30,8 @@ At a minimum, please add tags for the following categories:
 
 In addition, we recommend browsing the complete set of categories for which you
 may add other tags. These will improve the findability of your data.
+
+[[images/create-dataset-add-tags.jpeg]]
 
 For each category, add tags using the following procedure:
 1. Scroll down the Dataset record page to the category.

@@ -6,7 +6,7 @@ Begin your data submission by creating a Dataset record.
 
 1. Go the the [FaceBase](www.facebase.org) site.
 2. Login
-3. Go to the [Dataset Create Form](https://dev.facebase.org/data/recordedit/#1/isa:dataset)
+3. Go to the [Dataset Create Form](https://www.facebase.org/data/recordedit/#1/isa:dataset)
 4. Note that the Accession will be generated on submission of the form.
 5. Pick your Project from the drop down list.
 6. Fill in the required fields:

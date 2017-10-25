@@ -20,7 +20,7 @@ Begin your data submission by creating a Dataset record.
 ## Add tags
 
 Now that you have added a new Dataset record, you should be back on the display
-page for the new Dataset. Since you are logged in as a `facebase-writer` you will
+page for the new Dataset. Since you are logged in as a `FaceBase Writers` you will
 see many categories of related records. These related records will start off empty
 for your new dataset.
 

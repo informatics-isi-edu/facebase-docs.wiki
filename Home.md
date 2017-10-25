@@ -53,7 +53,7 @@ Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 
 1. You should be a member of a project listed in our [project directory](https://www.facebase.org/data/recordset/#1/isa:project).
 2. You should have a FaceBase user account.
-3. You should be a member of the `facebase-writers` group. If you are not, contact us.
+3. You should be a member of the `FaceBase Writers` group. If you are not, contact us.
 
 ## Get Started
 

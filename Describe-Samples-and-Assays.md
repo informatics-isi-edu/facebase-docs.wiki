@@ -7,6 +7,8 @@ All of the instructions that follow assume you are logged in to the FaceBase sit
 
 Begin by entering metadata regarding the biosamples in your dataset.
 
+[[images/describe-sample.jpeg]]
+
 1. Go to your Dataset record page.
     - Do not use the _edit_ mode of the page; remain on the display page.
 2. Scroll down the page to find the Sample section.
@@ -33,6 +35,8 @@ on one of the 'edit' forms you can find a '+' button near the top right hand
 side. By pressing the '+' the form will expand to include another column for data
 entry of another record. You can expand the form in order to enter up to 200
 records at a time.
+
+[[images/describe-sample-multi.jpeg]]
 
 As usual, the form will not be submitted until you click the 'Submit Data'
 button. Note that the entire form with all records will succeed or fail to be
@@ -61,16 +65,17 @@ will be populated for you.
 
 1. Go the Dataset or Sample record
 2. Scroll down the page to find the Assay section.
+    [[images/describe-sample-add-assay.jpeg]]
     - If you do not see the Assay section, click the 'Show All Related Records'
       link near the top right of the page.
 3. To the right of the Assay heading, click the 'Add' link.
 4. Fill in the form as complete as possible and relevant to your data.
+    [[images/describe-sample-assay.jpeg]]
 5. When you are done, click on the 'Submit Data' button.
-6. You will see a confirmation page that displays the entered data. Note that at
-    this time, the confirmation page has minimal or no formatting so it may look
-    different than the normal display page.
-7. When you are done viewing the confirmation page, close the browser tab and
+6. You will see the newly entered assay.
+7. When you are done viewing the new assay record, close the browser tab and
     return to the Dataset or Sample page. You should now see the newly entered Assay.
+    [[images/describe-sample-new-assay.jpeg]]
 
 ### Special Instructions for General/Bioinformatic Assay
 

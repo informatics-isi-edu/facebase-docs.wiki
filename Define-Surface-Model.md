@@ -4,6 +4,8 @@ The instructions here assume you are logged in to the FaceBase site.
 
 ## Create the model record
 
+[[images/define-surface.jpeg]]
+
 1. Go to your Dataset page.
 2. Scroll down the page to the '3D Surface Models' section.
 3. Click the 'Add' link to the right of the section heading.
@@ -22,8 +24,10 @@ The instructions here assume you are logged in to the FaceBase site.
 1. Go to your 3D Surface Model page. If you just followed the instructions
     above, you will be on the right page.
 2. Scroll down to the 'Mesh Model Objects' section.
+    [[images/define-surface-add-mesh.jpeg]]
 3. Click the 'Add' link to the right of the section heading.
 4. Fill in the form:
+    [[images/define-surface-pick-mesh.jpeg]]
     - You must pick the 'Mesh'. When you 'Pick a value' you will get a listing
       of the known mesh files in the catalog. You can search for your mesh based
       on its file name or its accession number. It is also possible to directly

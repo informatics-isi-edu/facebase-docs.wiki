@@ -77,7 +77,7 @@ will be populated for you.
     return to the Dataset or Sample page. You should now see the newly entered Assay.
     [[images/describe-sample-new-assay.jpeg]]
 
-### Special Instructions for General/Bioinformatic Assay
+### Additional Instructions for General/Bioinformatic Assay
 
 You may skip Library, Alignment, and Tracks at this time.
 
@@ -95,10 +95,13 @@ processed data files.
 If it helps, you can repeat steps 2-5 as many times as you need, rather than
 picking all files in one pass.
 
-### Special Instructions for Imaging Assay
+### Additional Instructions for Imaging Assay
 
-- On the data entry form, the 'File' field will open a modal dialog for finding
-  an image that you previously uploaded. The image should be one of your NiFTI
-  or OME-TIFF images (not the JPEG or PNG thumbnails).
-- If staining was used in the imaging assay, you can add those details from the
-  Image Staining subsection of the display page.
+1. From the Imaging Assay data entry form.
+    [[images/describe-sample-imaging.jpeg]]
+2. The 'File' field will open a modal dialog for finding an image that you
+previously uploaded.
+    [[images/describe-sample-imaging-file.jpeg]]
+3. If staining was used in the imaging assay, you can add those details from the
+Image Staining subsection of the display page.
+    [[images/describe-sample-imaging-stain.jpeg]]

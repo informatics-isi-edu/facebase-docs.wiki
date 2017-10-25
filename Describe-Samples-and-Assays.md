@@ -63,7 +63,7 @@ pick the Sample to which the assay belongs. Conversely, if you add the assay fro
 the Sample record, the 'Sample' column (linking the assay back to the Sample)
 will be populated for you.
 
-1. Go the Dataset or Sample record
+1. Go to the Dataset or Sample record
 2. Scroll down the page to find the Assay section.
     [[images/describe-sample-add-assay.jpeg]]
     - If you do not see the Assay section, click the 'Show All Related Records'
@@ -79,13 +79,21 @@ will be populated for you.
 
 ### Special Instructions for General/Bioinformatic Assay
 
-- You may skip Library, Alignment, and Tracks at this time.
-- After entering an assay, you need to associate it with your sequencing and
-  processed data files.
-    - From the Assay display (not edit) page,
-    - find the Assay Files section and click 'Add'.
-    - Find the files that belong to this assay,
-    - check the checkbox next to them, and click submit.
+You may skip Library, Alignment, and Tracks at this time.
+
+After entering an assay, you need to associate it with your sequencing and
+processed data files.
+
+1. Go to the Assay record.
+2. Find the Assay Files section and click 'Add'.
+    [[images/describe-sample-assay-add-file.jpeg]]
+3. Find the files that belong to this assay.
+    [[images/describe-sample-assay-pick-file.jpeg]]
+4. Check the checkbox next to them.
+5. Click 'Submit Data'.
+
+If it helps, you can repeat steps 2-5 as many times as you need, rather than
+picking all files in one pass.
 
 ### Special Instructions for Imaging Assay
 

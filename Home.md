@@ -66,4 +66,4 @@ At present, vocabulary terms are managed by the Hub. If you cannot find a term
 you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).
 
 If you have imaging data, and you have uploaded mesh files, you can
-[define surface models](./Define-3dmodel) for your datasets.
+[define surface models](./Define-Surface-Model) for your datasets.

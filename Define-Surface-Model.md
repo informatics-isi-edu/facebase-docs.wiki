@@ -2,7 +2,7 @@ These instructions are for adding 3D models to the FaceBase site. We assume
 you have uploaded 'meshes' to the site per the [upload instructions](./Upload-Files).
 The instructions here assume you are logged in to the FaceBase site.
 
-## Define a 3D Surface Model
+## Create the model record
 
 1. Go to your Dataset page.
 2. Scroll down the page to the '3D Surface Models' section.
@@ -17,7 +17,7 @@ The instructions here assume you are logged in to the FaceBase site.
     - You can always come back and edit these values.
 5. Click 'Submit Data'
 
-## Add meshes to your 3D Model
+## Add meshes to your model
 
 1. Go to your 3D Surface Model page. If you just followed the instructions
     above, you will be on the right page.
@@ -40,6 +40,5 @@ To review your entry, you will need to go back to the Dataset page. You may
 need to refresh the page for the changes to take effect.
 
 **Known issue**: At the moment, there is a known limitation of the system that
-may prevent your model from showing up. Please contact us at the usual help
-address. This problem is known and a fix is in the pipeline, but may take a
-couple months before it is ready for release.
+may prevent your model from showing up immediately. A fix is in the pipeline
+and the problem will be resolved in the coming weeks.

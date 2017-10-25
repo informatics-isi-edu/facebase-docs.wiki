@@ -27,12 +27,12 @@ The instructions here assume you are logged in to the FaceBase site.
     [[images/define-surface-add-mesh.jpeg]]
 3. Click the 'Add' link to the right of the section heading.
 4. Fill in the form:
-    [[images/define-surface-pick-mesh.jpeg]]
     - You must pick the 'Mesh'. When you 'Pick a value' you will get a listing
       of the known mesh files in the catalog. You can search for your mesh based
       on its file name or its accession number. It is also possible to directly
       upload a new mesh by clicking the '+' on the upper right hand side of the
       modal dialog.
+      [[images/define-surface-pick-mesh.jpeg]]
     - You can customize the color (Color R...) in RGB color space.
     - You can customize the opacity. Note: there are some flaws with opacity
       rendering and you should report problems to us if you encounter them.

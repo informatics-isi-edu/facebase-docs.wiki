@@ -1,6 +1,6 @@
 Upload files to the FaceBase site. To upload files to FaceBase, you will first
-organize a directory of files, and then use the DERIVA-Upload application to
-perform the file upload
+organize a directory of files, and then use the DERIVA-Upload application or
+the deriva-upload-cli utility to perform the file upload.
 
 ## Human subjects data
 
@@ -81,7 +81,7 @@ All other users may install the tools from source. We recommend installing these
     $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
     ```
 
-## Upload your files interactively
+## Upload your files with a desktop application
 
 [[images/upload-files-interactive.jpeg]]
 
@@ -108,7 +108,7 @@ All other users may install the tools from source. We recommend installing these
 If there are any errors, they should be reported in the status panel beneath the
 file listing panel.
 
-## Upload your files with a command-line client
+## Upload your files with a command-line inteface
 
 In some cases you may want to upload data from a headless server. For this
 situation, you may use the `deriva-upload-cli` which is a command-line client (CLI)

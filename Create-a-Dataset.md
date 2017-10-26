@@ -4,13 +4,15 @@ Create a dataset record and add tags.
 
 Begin your data submission by creating a Dataset record.
 
-[[images/create-dataset.jpeg]]
-
 1. Go to the [Dataset Create Form](https://www.facebase.org/data/recordedit/#1/isa:dataset)
     - If you are not logged in, you will be redirected through the login flow.
+    - You can also get to the Dataset Create Form from 'www.facebase.org' ->
+    'Data Browser' -> 'New and Pending Releases' -> '+ Create' button.
+    [[images/create-dataset-link.jpeg]]
 2. Note that the Accession will be generated on submission of the form.
 3. Pick your Project from the drop down list.
 4. Fill in the required fields:
+    [[images/create-dataset.jpeg]]
     - Title: approximately one sentence of text.
     - Description: If you are submitting a standalone dataset (i.e., not part of a series), please provide ample description of your dataset. If your dataset is part of a series please reference a description of the series if not repeated for each. Note that the field accepts text with "markdown" rendering. There are controls on the form to help you use the formatting (bold, italics, lists, etc.).
 5. Pick a Thumbnail. Most users will first upload a thumbnail.

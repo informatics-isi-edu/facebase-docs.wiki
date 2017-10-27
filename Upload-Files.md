@@ -67,11 +67,11 @@ confirm that you want to open the application.
 ### Installing from source
 
 All other users may install the tools from source. We recommend installing these tools 
-in a [virtual environment](https://docs.python.org/3/tutorial/venv.html) of some form. 
+in a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) of some form. 
 The graphical interface depends on **Python 3** but the command-line interface should 
 be compatible with Python2.
 
-1. Activate your [virtual environment](https://docs.python.org/3/tutorial/venv.html).
+1. Activate your [Python virtual environment](https://docs.python.org/3/tutorial/venv.html).
 Here we assume you have created a virtual environment named `your-venv`. You can install
 deriva without using a virtual environment but it is our recommendation that you do.
     ```

@@ -66,19 +66,24 @@ confirm that you want to open the application.
 
 ### Installing from source
 
-All other users may install the tools from source. We recommend installing these tools in a virtual environment of some form. The graphical interface depends on **Python 3**.
+All other users may install the tools from source. We recommend installing these tools 
+in a [virtual environment](https://docs.python.org/3/tutorial/venv.html) of some form. 
+The graphical interface depends on **Python 3** but the command-line interface should 
+be compatible with Python2.
 
-1. Activate your virtual env.
+1. Activate your [virtual environment](https://docs.python.org/3/tutorial/venv.html).
+Here we assume you have created a virtual environment named `your-venv`. You can install
+deriva without using a virtual environment but it is our recommendation that you do.
     ```
-    $ source activate <your virtenv>
+    $ source your-venv/bin/activate
     ```
 2. Install `deriva-py` from source.
     ```
-    $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
+    (your-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
     ```
 3. Install `deriva-qt` from source (you can skip this step on a remote or headless host).
     ```
-    $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
+    (your-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
     ```
 
 ## Upload your files with a desktop application

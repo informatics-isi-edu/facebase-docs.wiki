@@ -79,8 +79,6 @@ will be populated for you.
 
 ### Additional Instructions for General/Bioinformatic Assay
 
-You may skip Library, Alignment, and Tracks at this time.
-
 After entering an assay, you need to associate it with your sequencing and
 processed data files.
 

@@ -70,8 +70,9 @@ To use the command-line interface or to use the graphical applications on an
 alternative platform, you may install from source.
 
 Requirements to install from source:
-- [Python 3.x](https://www.python.org/downloads/),
+- [Python 3.5+](https://www.python.org/downloads/),
 - `pip` (installed with Python 3.4 and above, by default),
+- (Linux users only) `python3-devel` package should be installed for your Linux distro,
 - a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended).
 
 1. Activate your [Python virtual environment](https://docs.python.org/3/tutorial/venv.html).

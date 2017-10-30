@@ -1,5 +1,7 @@
 Create a dataset record and add tags.
 
+**Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _dev_ or _staging_ site for data entry.
+
 ## Create the dataset record
 
 Begin your data submission by creating a Dataset record.

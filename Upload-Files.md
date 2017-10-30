@@ -75,18 +75,18 @@ Requirements to install from source:
 - a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended).
 
 1. Activate your [Python virtual environment](https://docs.python.org/3/tutorial/venv.html).
-Here we assume you have created a virtual environment named `your-venv`. You can install
+Here we assume you have created a virtual environment named `deriva-env`. You can install
 deriva without using a virtual environment but it is our recommendation that you do.
     ```
-    $ source your-venv/bin/activate
+    $ source deriva-env/bin/activate
     ```
 2. Install `deriva-py` from source.
     ```
-    (your-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
+    (deriva-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
     ```
 3. Install `deriva-qt` from source (you can skip this step on a remote or headless host).
     ```
-    (your-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
+    (deriva-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
     ```
 
 ## Upload your files with a desktop application
@@ -160,12 +160,12 @@ application.
 
 Get familiar with the CLI options:
 ```
-$ deriva-upload-cli --help
+(deriva-env) $ deriva-upload-cli --help
 ```
 
 From the command-line of your host, you will run a command like this:
 ```
-$ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset accession number>
+(deriva-env) $ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset accession number>
 ```
 
 ## Review and update status

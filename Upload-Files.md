@@ -38,6 +38,9 @@ subdirectory it finds them in. Please organize your files as follows:
 The `dataset accession number` must be a valid Dataset Accession Number, created
 previously and associated with your project.
 
+**Important**: If you are uploading mesh files please [read this](./Define-Surface-Model#known-limitations)
+before continuing.
+
 Here is an example of the directory layout.
 
 [[images/upload-files-organize.jpeg]]

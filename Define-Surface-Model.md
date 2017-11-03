@@ -2,6 +2,13 @@ These instructions are for adding 3D models to the FaceBase site. We assume
 you have uploaded 'meshes' to the site per the [upload instructions](./Upload-Files).
 The instructions here assume you are logged in to the FaceBase site.
 
+## Known Limitations
+
+At this time, we know of the following limitations:
+
+- Mesh file names must not include the '`;`' character, and it is probably best to avoid
+any "special characters" in mesh file names until further notice.
+
 ## Create the model record
 
 [[images/define-surface.jpeg]]

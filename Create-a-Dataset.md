@@ -11,7 +11,7 @@ Begin your data submission by creating a Dataset record.
     - You can also get to the Dataset Create Form from 'www.facebase.org' ->
     'Data Browser' -> 'New and Pending Releases' -> '+ Create' button.
     [[images/create-dataset-link.jpeg]]
-2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be generated on submission of the form.
+2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
 3. Pick your Project from the drop down list.
 4. Fill in the required fields:
     [[images/create-dataset.jpeg]]

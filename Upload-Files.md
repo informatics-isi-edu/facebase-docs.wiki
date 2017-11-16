@@ -36,7 +36,8 @@ subdirectory it finds them in. Please organize your files as follows:
 ```
 
 The `dataset accession number` must be a valid Dataset Accession Number, created
-previously and associated with your project.
+previously and associated with your project. If you are unsure, refer back to the
+[Create a Dataset](./Create-a-Dataset#create-the-dataset-record) instructions.
 
 **Important**: If you are uploading mesh files please [read this](./Define-Surface-Model#known-limitations)
 before continuing.

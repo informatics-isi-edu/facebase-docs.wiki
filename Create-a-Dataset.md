@@ -15,8 +15,8 @@ Begin your data submission by creating a Dataset record.
 3. Pick your Project from the drop down list.
 4. Fill in the required fields:
     [[images/create-dataset.jpeg]]
-    - Title: approximately one sentence of text.
-    - Description: If you are submitting a standalone dataset (i.e., not part of a series), please provide ample description of your dataset. If your dataset is part of a series please reference a description of the series if not repeated for each. Note that the field accepts text with "markdown" rendering. There are controls on the form to help you use the formatting (bold, italics, lists, etc.).
+    - Title: enter approximately one sentence of text that summarizes your data submission in a way that is meaningful to the prospective users of the data. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
+    - Description: If you are submitting a standalone dataset (i.e., not part of a series), please provide ample description of your dataset. If your dataset is part of a series please reference a description of the series if not repeated for each. Note that the field accepts text with "markdown" rendering. There are controls on the form to help you use the formatting (bold, italics, lists, etc.). The description should provide enough detail so that prospective users of the data could determine whether it may be relevant to their research questions.
 5. Pick a Thumbnail. Most users will first upload a thumbnail.
 6. Click Submit (upper right hand of the form)
 7. On the confirmation page, note your Accession number as this will be required for the following steps.
@@ -32,8 +32,13 @@ At a minimum, please add tags for the following categories:
 - Experiment Type
 - Organism
 
-In addition, we recommend browsing the complete set of categories for which you
-may add other tags. These will improve the findability of your data.
+In addition, browse the complete set of categories for which you
+may add other tags. These will improve the findability of your data. In general, your
+dataset should include as many relevant tags as possible and it is likely that it
+should have tags from these categories:
+- Age Stage
+- Phenotype
+- Anatomy
 
 [[images/create-dataset-add-tags.jpeg]]
 

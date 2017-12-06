@@ -15,16 +15,25 @@ public and will show up in searches on the site.
 ## Updating the dataset status
 
 When you first create a dataset, it will be in the "pending" state by default.
+Only the FaceBase Hub's Curators can update the Dataset "Status" flag. However,
+it is the Spoke's responsibility to communicate with the Hub when new Datasets
+are ready for review and to check back to make sure that your Datasets are
+flagged with the appropriate Status level.
 
 [[images/dataset-status-pending.jpeg]]
 
 After you have uploaded files and confirmed that the uploaded data are correct,
-you should return to the dataset page and update the 'status' field to the
-"released" state.
+you should contact the Hub to review the dataset and request that the 'status' 
+field be updated to the "released" state.
 
 Likewise, after you have entered metadata on samples and assays and confirmed
-that the details are correct, you should update the 'status' field to the
-"curated" state.
+that the details are correct, you should contact the Hub to review the dataset
+and request that the 'status' field be updated to the "curated" state.
+
+## Instructions for FaceBase Hub Curators
+
+These instructions are for the curators that are project members of the FaceBase 
+Hub.
 
 1. Go to your Dataset record.
 2. Click the 'Edit' button near the upper right hand side of the page.

@@ -51,11 +51,24 @@ Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 
 ### Prerequisite for submitting data
 
-1. You should be a member of a project listed in our [project directory](https://www.facebase.org/data/recordset/#1/isa:project).
-2. You should have a FaceBase user account.
-3. You should be a member of the `FaceBase Writers` group. If you are not, go to this link and request to join the group: [https://www.globus.org/app/groups/01c7bf28-2622-11e7-9ad7-22000b74c0b7/about](https://www.globus.org/app/groups/01c7bf28-2622-11e7-9ad7-22000b74c0b7/about)
-    * If you do not already have a Globus login, you will be presented with a few options for creating one.
-    * Once you request to join the group, one of the administrators will need to approve your request. You will be notified by email once they do.
+1. You should have a FaceBase user account.
+2. You should be a member of a FaceBase Spoke project listed in the [project directory](https://www.facebase.org/data/recordset/#1/isa:project).
+3. Your user account should be a [member of the user group](#group-membership) associated with your FaceBase spoke project.
+
+## Group Membership
+
+Your FaceBase user account must be associated with the "user group" for your FaceBase Spoke project. The membership link for each project is listed on the project page.
+
+1. Go to the online [project directory](https://www.facebase.org/data/recordset/#1/isa:project).
+2. Find your project in the listing (you can search on PI(s) last name, funding, or project description).
+3. Click on the "eye" icon to see the detail page of your spoke project.
+4. Login to FaceBase using your FaceBase account, if you are not already logged in.
+5. Follow the membership link, as circled in this screen shot.
+    [[images/project-membership.jpeg]]
+6. The link will take you to the group page on the Globus.org site.
+7. Click on "Join Group", as circled in this screen shot.
+    [[images/join-group.jpeg]]
+8. Your membership request will be reviewed and approved by the Hub and/or Spoke PI.
 
 ## Get Started
 

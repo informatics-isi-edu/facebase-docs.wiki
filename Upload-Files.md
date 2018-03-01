@@ -70,8 +70,9 @@ confirm that you want to open the application.
 
 ### Installing from source
 
-To use the command-line interface or to use the graphical applications on an 
-alternative platform, you may install from source.
+To use the command-line interface on an alternative platform, you may install from source. *Note*
+that only the `deriva-upload-cli` is supported. You will still need to run the DERIVA-Auth agent
+on a Windows or Mac OS desktop to establish the authenticated session with the server.
 
 Requirements to install from source:
 - [Python 3.5+](https://www.python.org/downloads/),
@@ -79,19 +80,21 @@ Requirements to install from source:
 - (Linux users only) `python3-devel` package should be installed for your Linux distro,
 - a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended).
 
-1. Activate your [Python virtual environment](https://docs.python.org/3/tutorial/venv.html).
+1. Download the [deriva-py 0.4.0.tar.gz](https://github.com/informatics-isi-edu/deriva-py/archive/0.4.0.tar.gz)
+archive and uncompress it.
+    ```
+    $ tar zxf 0.4.0.tar.gz
+    ```
+2. Activate your [Python virtual environment](https://docs.python.org/3/tutorial/venv.html).
 Here we assume you have created a virtual environment named `deriva-env`. You can install
 deriva without using a virtual environment but it is our recommendation that you do.
     ```
     $ source deriva-env/bin/activate
     ```
-2. Install `deriva-py` from source.
+3. Install `deriva-py` using the Python `pip` utility.
     ```
-    (deriva-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-py.git
-    ```
-3. Install `deriva-qt` from source (you can skip this step on a remote or headless host).
-    ```
-    (deriva-env) $ pip install --upgrade git+https://github.com/informatics-isi-edu/deriva-qt.git
+    (deriva-env) $ cd deriva-py-0.4.0
+    (deriva-env) $ pip install .
     ```
 
 ## Upload your files with a desktop application

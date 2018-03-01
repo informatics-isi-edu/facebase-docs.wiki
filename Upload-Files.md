@@ -54,10 +54,10 @@ platforms.
 
 ### Installing from binaries
 
-1. Go to the [deriva-qt releases site](https://github.com/informatics-isi-edu/deriva-qt/releases).
-2. Download the latest `DERIVA-Upload-x.y.z.zip` file for your platform (Windows or macOS).
+1. Go to the [Deriva Authentication Agent and Upload Utility (0.4.0)](https://github.com/informatics-isi-edu/deriva-qt/releases/tag/0.4.0) release page.
+2. Download the `DERIVA-Upload-0.4.0-{osx|win}.zip` file for your platform (Windows or macOS).
     - If you plan to use the command-line interface for uploading files from a remote host, you
-      should instead download the `DERIVA-Auth-x.y.z.zip` to your desktop or laptop.
+      should instead download the `DERIVA-Auth-0.4.0-{osx|win}.zip` to your desktop or laptop.
 3. Unzip the zip file.
 4. Copy the application to your file system:
     - On Windows, drag the ".exe" file to some location (e.g., your desktop or documents folder)

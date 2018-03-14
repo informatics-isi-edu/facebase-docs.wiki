@@ -14,7 +14,7 @@ FaceBase uses a self-serve process for data submission.
 
 ### Who can submit data?
 
-Currently, FaceBase accepts data from a limited set of data producers, often referred to as our "Spoke" projects. We do occasionally receive approval from our Program Managers to accept other data, typically from NIDCR funded projects. If you would like to find out if FaceBase could host your data, please contact [FaceBase Help](mailto:help@facebase.org).
+Currently, FaceBase accepts data from a limited set of data producers, often referred to as our "Spoke" projects. We do occasionally receive approval from our Program Officers to accept other data, typically from NIDCR funded projects.
 
 ### Supported experiment types
 
@@ -22,31 +22,35 @@ FaceBase data should be the product of or useful for craniofacial research. [See
 
 ### Data model
 
-If you are submitting data to FaceBase, we recommend that you begin by reviewing our data model.
-
-[[images/facebase-erd-small.jpeg]]
-
-Key concepts and relationships:
+If you are submitting data to FaceBase, we recommend that you begin by reviewing our data model. Key concepts and relationships:
 
 - Project: represents a research project (e.g., a Spoke project, R01 investigation, etc.)
 - Person: a directory of persons (name, email, etc.)
   - a person is related to the project as an investigator or a member
 - Dataset: represents a unit of data collected and submitted to the FaceBase site. Typically, a dataset represents a whole or a logical unit of an investigation (i.e., a study within an overall investigation/project).
-- Sample: represents the biosample used in an study. There may be many samples in a dataset.
-- Assay: represents a general bioinformatics assay (sometimes called an analyte assay). It is intended to broadly cover RNA-seq, ChIP-seq, Microarray, and other closely related assay types. There may be many assays per sample.
+- Experiment (a.k.a., assay): represents a an experiment at a fine-grained unit of detail. It is intended to broadly cover multiple "bioinformatics" (i.e., sequencing or array) and imaging (i.e., various forms of microscopy) assay types. An experiment will generally be conduct on multiple biological replicates. An experiment may reference another experiment as its "control."
+- Biosample: represents the biosample used in an study. There may be many biosamples in a dataset and biosamples are generally grouped together and associated with an Experiment as a collection of biological replicates. Note that FaceBase does not collect physical tissue samples. The 'biosample' here is only the metadata used to describe the physical samples used in your experiments.
+- Replicate: a 'replicate' entity in the database represents the association between an Experiment and a Biosample entities. To keep things simple for data entry and display, the 'replicate' has simple numeric columns to record the "biological replicate number" and "technical replicate number."
 - Enhancer (Assay): represents an enhancer reporter assay.
-- Imaging (Assay): represents imaging assays, including CT and microscopy.
 - Clinical (Assay): represents clinical assays.
 
-Files in FaceBase fall into the following categories and each have a metadata table in the database to represent them:
+### Data types
 
-- File: catch all for data files of any type that are to be made available for download from the FaceBase site. **Important note**: please upload individual files for most of your data types such as .cel, .fastq.gz, .bam, etc. The intention of the Hub is for individual file level information to be annotated rather than bundled as .zip files. Accepted formats: any
-- Thumbnail: relatively small, lower fidelity, images (not to be confused with "imaging" data like NiFTI "volumes"). These should be relatively small in file size as they will be loaded on the Web when viewing dataset pages. Accepted formats: JPEG and PNG
-- Track: track files to be displayed online in the JBrowse viewer and available via FaceBase's "track hub" for display in the UCSC Genome Browser. Accepted formats: BigBed (bb), BigWig (bw), BED (bed).
-- Mesh: 3D mesh files for the online 3D model viewer. Accepted formats: OBJ (must be gzipped and given the file extension 'obj.gz')
+Most data files in FaceBase should be associated with a Replicate entity. If you are submitting sequencing, array, or imaging data, it must be recorded in the following classes of entities and associated with a replicate entity.
+- Sequencing Data: "raw" sequencing data (fastq files). These must be gzipped and use the '.fastq.gz' file extension. If you use the common naming scheme to indicate the sequence read number, 'example_1.fastq.gz' or 'example_R2.fastq.gz', the system will automatically extract the read number from the file name.
+- Processed Data: data that are derived from sequencing data through a particular pipeline. Usually fastqc reports (.fastqc.tgz or .fastqc.zip), count files (.count), and of course alignment mapping files (.bam) and indexes (.bam.bai).
+- Track Data: data that are derived from sequencing or processed data and used in genome browsers, such as BED (.bed), bigBed (.bb), and bigWig (.bw) files.
+- Imaging Data: high-resolution 3D or 2D imaging data, such as micro-CT accepted in NIfTI format gzipped (.nii.gz), confocal or other microscopy sources in TIFF or OME-TIFF (.tiff or .ome.tiff), and other sources in JPEG (.jpg or .jpeg).
+- Mesh Data: 3D model "mesh" files that are generally derived from imaging data. Currently, we only accept Wavefront OBJ format and it must be gzipped (.obj.gz). If you want these files to be visible online in the Hub's online mesh viewer, we strongly advise that you limit the size of any model (which may include more than one obj.gz mesh object) to under 10 MB. The entire model must be downloaded to the user's browser in order to view, and therefore larger models can be prohibitively time consuming to download for users on slower networks. Multiple mesh data entities can be associated with each imaging data entity.
+- Thumbnails: smaller images that give a representation of imaging data. These thumbnails are displayed online in the Hub's data browser and do not require login for users to view and therefore a good way of showing users enough about the images to encourage them to login (or signup) and download your data.  Multiple thumbnails can be associated with each imaging data entity.
 
-The policy of the NIDCR is that primary and derived research data that are made available on the site may be downloaded only by registered users of the FaceBase site. Most users that have a legitimate research interest in obtaining our data will be granted access (i.e., if you are faculty, student, or staff in a university anywhere in the world you are likely to be granted access; if you are in a commercial company or non-profit research institute you will need to state your research interest we will review your request).
+Finally, the site allows for an "other" or "generic" files category for the dataset. However, this is only to be used for data files that fall outside of the above categories. Please do not submit any of the above data types in this general "file" category. For example, a good use for the generic file category is a spreadsheet that gives additional measures about your imaging or sequencing experiment that are relevant across your entire dataset and are not specific to any one experiment or replicate or file.
 
+Thumbnails can also be uploaded and displayed directly on the main page of your dataset. In order for a thumbnail to appear on the main page of your dataset, you need to reference your dataset from the thumbnail record's "dataset" field *and* you need to set the "Show On Dataset" field to "True."
+
+### Data sharing policy
+
+The policy of the NIDCR is that primary and some processed research data that are made available on the site may be downloaded only by registered users of the FaceBase site. Most users that have a legitimate research interest in obtaining our data will be granted access (i.e., if you are faculty, student, or staff in a university anywhere in the world you are likely to be granted access; if you are in a commercial company or non-profit research institute you will need to state your research interest we will review your request).
 Thumbnails, Tracks, and Meshes are publicly available without login to the site.
 
 ### Prerequisite for submitting data
@@ -90,13 +94,14 @@ Your FaceBase user account must be associated with the "user group" for your Fac
 
 ## Get Started
 
-To submit new data, follow these instructions.
-1. [Create a Dataset](./Create-a-Dataset)
-2. [Upload Files](./Upload-Files)
-3. [Describe Samples and Assays](./Describe-Samples-and-Assays)
+**UNDER CONSTRUCTION** We recently made a major upgrade of the FaceBase database and the instructions for submitting data are being updated to reflects the new data model. The rest of this site is under construction.
+
+The revised procedures for submitting data will include the following steps (in this order):
+1. Create a Dataset record
+2. Create Experiment, Biosample, and Replicate records
+3. finally, Upload files by referencing the Experiment and Biosample.
+
+Instructions on this site will be updated over the next few days.
 
 At present, vocabulary terms are managed by the Hub. If you cannot find a term
 you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).
-
-If you have imaging data, and you have uploaded mesh files, you can
-[define surface models](./Define-Surface-Model) for your datasets.

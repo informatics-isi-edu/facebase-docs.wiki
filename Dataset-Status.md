@@ -32,8 +32,8 @@ and request that the 'status' field be updated to the "curated" state.
 
 ## Instructions for FaceBase Hub Curators
 
-These instructions are for the curators that are project members of the FaceBase 
-Hub.
+These instructions are for the curators that are project *members of the FaceBase 
+Hub*.
 
 1. Go to your Dataset record.
 2. Click the 'Edit' button near the upper right hand side of the page.

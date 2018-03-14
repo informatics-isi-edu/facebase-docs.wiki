@@ -12,7 +12,7 @@ Begin your data submission by creating a Dataset record.
     'Data Browser' -> 'New and Pending Releases' -> '+ Create' button.
     [[images/create-dataset-link.jpeg]]
 2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
-3. Pick your Project from the drop down list.
+3. Pick your Project from the drop down list. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
 4. Fill in the required fields:
     [[images/create-dataset.jpeg]]
     - Title: enter approximately one sentence of text that summarizes your data submission in a way that is meaningful to the prospective users of the data. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".

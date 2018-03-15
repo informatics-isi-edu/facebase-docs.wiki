@@ -16,6 +16,13 @@ FaceBase uses a self-serve process for data submission.
 
 Currently, FaceBase accepts data from a limited set of data producers, often referred to as our "Spoke" projects. We do occasionally receive approval from our Program Officers to accept other data, typically from NIDCR funded projects.
 
+### Human subjects data (restricted data)
+
+Please see the [data access policy](https://www.facebase.org/methods/policies/) on the FaceBase site, regarding what data are classified as 'restricted' (human subjects) data. **Do not** upload any 'restricted' data to the FaceBase site. Instead,
+if you have restricted data that is of interested to FaceBase, please [contact us](mailto:help@facebase.org) for special instructions for submitting human subjects data.
+
+For sequencing experiments involving human subjects data (even if your IRB classifies it as open data), you must only submit your raw sequencing data (i.e., fastq files) through the human subjects data submission protocol. However, you may submit your track data files that contain _only_ frequencies or genomic positions through the online tools for display in our genome browser.
+
 ### Supported experiment types
 
 FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/data/recordset/#1/isa:experiment_type@sort(term))

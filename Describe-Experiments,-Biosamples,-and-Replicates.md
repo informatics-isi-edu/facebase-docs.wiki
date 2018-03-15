@@ -85,13 +85,14 @@ Create an experiment record if you are doing RNA-seq, ChIP-seq, array, imaging
 range of experiment types, in many cases you will only fill in a small (sometimes 
 only 1-2) number of fields.
 
+[[images/describe-experiment-seq.jpeg]]
+
 1. Go to the Dataset record
 2. Scroll down the page to find the Experiment section.
     - If you do not see the Experiment section, click the 'Show All Related Records'
       link near the top right of the page.
 3. To the right of the Experiment heading, click the 'Add' link.
 4. Fill in the form as complete as possible and relevant to your data.
-    [[images/describe-experiment-seq.jpeg]]
     The example above shows a hypothetical RNA-seq experiment. Note that many fields
     are left blank because they are not relevant to this experiment type. Imaging
     experiments may only fill in the experiment type (and optional local identifier).

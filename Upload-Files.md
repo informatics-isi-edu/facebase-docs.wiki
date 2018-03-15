@@ -216,3 +216,7 @@ If you uploaded 3D model mesh objects (.obj.gz) and you want to display a 3D mod
 the dataset page, follow the instructions to [define surface models](./Define-Surface-Model). 
 
 ### Display of Genome Browser tracks
+
+If you uploaded genome browser track data and you want to display your tracks on the
+dataset page, go to your dataset, edit it, set the "Genome Browser" field to "true," and
+submit the form.

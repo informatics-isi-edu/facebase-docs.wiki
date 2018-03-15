@@ -209,3 +209,10 @@ updated record.
 If you uploaded thumbnails, and you want those thumbnails to appear on the main page
 of your dataset, find the thumbnail record, edit it, and set the "Show In Dataset" 
 attribute to "True".
+
+### Display of surface models
+
+If you uploaded 3D model mesh objects (.obj.gz) and you want to display a 3D model on 
+the dataset page, follow the instructions to [define surface models](./Define-Surface-Model). 
+
+### Display of Genome Browser tracks

@@ -9,11 +9,12 @@ All of the instructions that follow assume you are logged in to the FaceBase sit
 
 The main steps involve:
 - [creating biosamples](#create-biosamples)
-- creating experiments
-- creating replicates to associate experiments-biosamples
+- [creating experiments](#create-experiments)
+- [creating replicates](#create-replicates) to associate experiments-biosamples
 
 If you are entering enhancer data or clinical/human subjects metdata, you may 
 skip to the bottom.
+- [creating other assays](#creating-records-for-other-assay-types)
 
 ## Create biosamples
 
@@ -99,7 +100,7 @@ only 1-2) number of fields.
 7. When you are done viewing the new experiment record, close the browser tab and
     return to the Dataset page. You should now see the newly entered experiment.
 
-### Create Replicates
+### Create replicates
 
 You now need to associate your Experiment record with the Biosample records that 
 were used as the biological replicates in the experiment.

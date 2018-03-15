@@ -147,9 +147,11 @@ In some cases you may want to upload data from a headless server. For this
 situation, you may use the `deriva-upload-cli` which is a command-line client (CLI)
 that performs the same operations as the `DERIVA-Upload` application. The CLI,
 however, requires that you establish a bearer token using an authentication agent
-`DERIVA-Auth`. You may run `DERIVA-Auth` on your local desktop or laptop, establish
+`DERIVA-Auth`. 
+
+**IMPORTANT** You must run `DERIVA-Auth` on your local desktop or laptop, establish
 the token, and run the `deriva-upload-cli` on your remote headless server. A caveat
-is that the bearer token will expire in 30 minutes if you shutdown the authentication
+is that the bearer token will **expire in 30 minutes** if you shutdown the authentication
 agent. For long transfers, keep the authentication agent running on your local
 system while the remote transfer is in progress.
 

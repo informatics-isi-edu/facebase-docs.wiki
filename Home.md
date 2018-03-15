@@ -101,14 +101,10 @@ Your FaceBase user account must be associated with the "user group" for your Fac
 
 ## Get Started
 
-**UNDER CONSTRUCTION** We recently made a major upgrade of the FaceBase database and the instructions for submitting data are being updated to reflects the new data model. The rest of this site is under construction.
-
-The revised procedures for submitting data will include the following steps (in this order):
-1. Create a Dataset record
-2. Create Experiment, Biosample, and Replicate records
-3. finally, Upload files by referencing the Experiment and Biosample.
-
-Instructions on this site will be updated over the next few days.
+The process for submitting data will generally include the following steps (in this order):
+1. [Create a Dataset entry](./Create-a-Dataset)
+2. [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)
+3. [Upload data files](./Upload-Files)
 
 At present, vocabulary terms are managed by the Hub. If you cannot find a term
 you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).

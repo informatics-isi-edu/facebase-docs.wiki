@@ -106,6 +106,8 @@ only 1-2) number of fields.
 You now need to associate your Experiment record with the Biosample records that 
 were used as the biological replicates in the experiment.
 
+[[images/describe-experiment-replicate.jpeg]]
+
 1. Go to the Experiment record (where you left off from the previous step)
 2. Scroll down the page to find the Replicate section.
     - If you do not see the Replicate section, click the 'Show All Related Records'
@@ -120,7 +122,6 @@ were used as the biological replicates in the experiment.
     have none), and you are likely to leave this as "1" for all entries which is okay. 
     But you must increment the bioreplicate number.
 6. This is a good time to use the multi-entry feature of the form.
-    [[images/describe-experiment-replicate.jpeg]]
 7. When you are done, click on the 'Submit Data' button.
 8. You will see the newly entered replicate.
 9. When you are done viewing the new replicate record, close the browser tab and

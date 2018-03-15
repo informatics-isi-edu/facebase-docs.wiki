@@ -33,7 +33,7 @@ automatically link your data into the corresponding replicate records.
 
 ## Create biosamples
 
-Enter metadata regarding the biosamples in your dataset. *FaceBase does not collection
+Enter metadata regarding the biosamples in your dataset. *FaceBase does not collect
 tissue or other physical samples. The 'biosamples' here are metadata to describe the
 physical samples you used in your experiments only.*
 

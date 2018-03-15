@@ -1,9 +1,6 @@
 If you have [created a Dataset](./Create-a-Dataset) then you are ready to 
 describe the experiments and biosamples for your dataset.
 
-These instructions are only relevant to sequencing (and other bioinformatic)
-assays and imaging experiments, involving mouse and zebrafish biosamples.
-
 You should complete these steps *before* [uploading files](./Upload-Files) 
 even if you are planning to upload using the bulk upload (desktop or 
 command-line) client tools.

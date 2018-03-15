@@ -8,9 +8,9 @@ command-line) client tools.
 All of the instructions that follow assume you are logged in to the FaceBase site.
 
 The main steps involve:
-- [creating biosamples](#create-biosamples)
-- [creating experiments](#create-experiments)
-- [creating replicates](#create-replicates) to associate experiments-biosamples
+- [create biosamples](#create-biosamples)
+- [create experiments](#create-experiments)
+- [create replicates](#create-replicates) to associate experiments-biosamples
 
 If you are entering enhancer data or clinical/human subjects metdata, you may 
 skip to the bottom.

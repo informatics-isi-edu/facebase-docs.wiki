@@ -127,7 +127,7 @@ were used as the biological replicates in the experiment.
 ### Uploading data files
 
 When you have created your replicate records, you are now ready to 
-[uploading files](./Upload-Files). There are two options for uploading files:
+[upload files](./Upload-Files). There are two options for uploading files:
 1. *Recommended* Use the bulk upload utilities described on the 
     [uploading files](./Upload-Files) page of this wiki.
 2. Go to each replicate page and scroll down the page to enter sequencing, 

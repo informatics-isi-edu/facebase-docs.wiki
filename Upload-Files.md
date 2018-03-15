@@ -71,10 +71,10 @@ platforms.
 
 ### Installing from binaries
 
-1. Go to the [Deriva Authentication Agent and Upload Utility (0.4.0)](https://github.com/informatics-isi-edu/deriva-qt/releases/tag/0.4.0) release page.
-2. Download the `DERIVA-Upload-0.4.0-{osx|win}.zip` file for your platform (Windows or macOS).
+1. Go to the [Deriva Authentication Agent and Upload Utility (0.4.4)](https://github.com/informatics-isi-edu/deriva-qt/releases/tag/0.4.4) release page.
+2. Download the `DERIVA-Upload-0.4.4-{osx|win}.zip` file for your platform (Windows or macOS).
     - If you plan to use the command-line interface for uploading files from a remote host, you
-      should instead download the `DERIVA-Auth-0.4.0-{osx|win}.zip` to your desktop or laptop.
+      should instead download the `DERIVA-Auth-0.4.4-{osx|win}.zip` to your desktop or laptop.
 3. Unzip the zip file.
 4. Copy the application to your file system:
     - On Windows, drag the ".exe" file to some location (e.g., your desktop or documents folder)
@@ -97,10 +97,10 @@ Requirements to install from source:
 - (Linux users only) `python3-devel` package should be installed for your Linux distro,
 - a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended).
 
-1. Download the [deriva-py 0.4.0.tar.gz](https://github.com/informatics-isi-edu/deriva-py/archive/0.4.0.tar.gz)
+1. Download the [deriva-py 0.4.4.tar.gz](https://github.com/informatics-isi-edu/deriva-py/archive/0.4.4.tar.gz)
 archive and uncompress it.
     ```
-    $ tar zxf 0.4.0.tar.gz
+    $ tar zxf 0.4.4.tar.gz
     ```
 2. Activate your [Python virtual environment](https://docs.python.org/3/tutorial/venv.html).
 Here we assume you have created a virtual environment named `deriva-env`. You can install
@@ -110,7 +110,7 @@ deriva without using a virtual environment but it is our recommendation that you
     ```
 3. Install `deriva-py` using the Python `pip` utility.
     ```
-    (deriva-env) $ cd deriva-py-0.4.0
+    (deriva-env) $ cd deriva-py-0.4.4
     (deriva-env) $ pip install .
     ```
 

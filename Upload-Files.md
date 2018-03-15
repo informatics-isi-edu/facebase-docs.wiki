@@ -195,12 +195,17 @@ From the command-line of your host, you will run a command like this:
 (deriva-env) $ deriva-upload-cli --token <token goes here> www.facebase.org path/to/<dataset accession number>
 ```
 
-## Review and update status
+## Review the uploaded files
 
-Return to the FaceBase site to your Dataset record. You should now see your
-Files and Thumbnails listed. You will not see the tracks and the meshes just
-yet. You will need to login to the site to see your files until the dataset
-"status" has been upgraded to "released".
+Return to the FaceBase site to your Dataset record. Drill down through the Experiments
+and Replicates in order to see the data files that you have uploaded. Make sure that 
+their metadata are correct. For example, if you uploaded raw sequencing files, make sure
+that the "paired" and "read" attributes are correct in the metadata seen on the site. 
+If they are incorrect, click the 'edit' icon, correct the attribute, and 'Submit' the 
+updated record.
 
-When you have reviewed your files, update the [dataset status](./Dataset-Status)
-to "released".
+### Display of thumbnails
+
+If you uploaded thumbnails, and you want those thumbnails to appear on the main page
+of your dataset, find the thumbnail record, edit it, and set the "Show In Dataset" 
+attribute to "True".

@@ -148,5 +148,5 @@ click "Submit."
 
 ## Review and update status
 
-When you have reviewed your biosample, experiment, and/or other metadata, update 
-the [dataset status](./Dataset-Status) to "curated".
+When you have reviewed your biosample, experiment, and/or other metadata, you are
+ready to [upload files](./Upload-Files).

@@ -146,7 +146,7 @@ from the Dataset record. Scroll down to the respective section and click the "Ad
 link from the right-hand side. Fill in the details as completely as possible and
 click "Submit."
 
-## Review and update status
+## Review your entries
 
 When you have reviewed your biosample, experiment, and/or other metadata, you are
 ready to [upload files](./Upload-Files).

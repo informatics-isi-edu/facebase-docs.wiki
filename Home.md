@@ -116,5 +116,5 @@ The process for submitting data will generally include the following steps (in t
 4. Review your completed datasets with your PI or Co-PIs
 5. Notify the Hub at help@facebase.org to _release_ your datasets to the public.
 
-**IMPORtANT* Your datasets _are not released_ until the Hub reviews them and updates their release status.
+**IMPORTANT** Your datasets _are not released_ until the Hub reviews them and updates their release status.
 Until the Hub has released your datasets, they are not visible and usable by the public.

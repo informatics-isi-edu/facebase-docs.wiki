@@ -1,6 +1,10 @@
-Upload files to the FaceBase site. To upload files to FaceBase, you will first
-organize a directory of files, and then use the DERIVA-Upload application or
-the deriva-upload-cli utility to perform the file upload.
+You must first create a dataset and describe the experiments, biosamples, and
+replicates used for that dataset. Once you have completed those steps you may
+upload data files.
+
+The steps will generally follow:
+1. organize your files into a specific directory hierarchy
+2. use one of our desktop or command-line upload tools.
 
 ## Human subjects data
 
@@ -20,27 +24,40 @@ help us keep sufficient storage available for new data.
 ## Organizing your files
 
 The upload application will scan a directory of your choice and identify the
-files for upload. It will process them according to simple rules based on the
-subdirectory it finds them in. Please organize your files as follows:
+files for upload. It will process them according to rules based on the
+subdirectories it finds them in. Please organize your files as follows:
 
 ```
-<dataset accession number>/
-    data/
-        any files...
-    thumbnails/
-        jpeg, jpg, or png files...
-    tracks/
-        bw, bb, or bed files...
-    meshes/
-        obj.gz files...
+<dataset>/<experiment>/<biosample>/<#>/
+    seq/
+        raw sequencing files (.fastq.gz)
+    proc/<mapping-assembly>/
+        processed data (.bam, .bam.bai, .count, .tsv, .fastgq{.tgz|.zip})
+        track data (.bed, .bb, .bw)
+    img/
+        high-resolution imaging data (.nii.gz, .ome.tif[f], .aim, .tif[f], .jp[e]g)
+    mesh/<derived-from>/
+        3D model mesh objects (.obj.gz)
+    thumb/<derived-from>/
+        low-resolution "thumbnail" images (.jp[e]g, .png)
 ```
 
-The `dataset accession number` must be a valid Dataset Accession Number, created
-previously and associated with your project. If you are unsure, refer back to the
-[Create a Dataset](./Create-a-Dataset#create-the-dataset-record) instructions.
+Where:
+- `<dataset>` is the Dataset accession number, e.g., `FB00000123`
+- `<experiment>` is the _local identifier_ for the experiment, e.g., `RS1234`
+- `<biosample>` is the _local identifier_ for the biosample, e.g., `RS1234_1`
+- `<#>` is the _technical_ replicate number, e.g., `1`
+- `mapping-assembly` is the reference genome mapping assembly, i.e., `mm9`, 
+    `mm10`, `hg18`, `hg19`
+- `derived-from` is a directory using the _exact_ same name as a filename 
+    _including file extension_ from your raw images under the `img` directory, 
+    e.g., `.../my-confocal-image.ome.tiff/...`.
 
-**Important**: If you are uploading mesh files please [read this](./Define-Surface-Model#known-limitations)
-before continuing.
+**NOTE** it is generally advised to avoid _special characters_ in your filenames like
+`;`, `#`, spaces `' '`, `$`, etc. These have to be converted into what is known as
+`%`-encodings per the Web standards. In general, we believe we are able to support
+special characters, but this can be a source of confusion and errors at times. For 
+more information, see this [Wikipedia article on Percent-encoding](https://en.wikipedia.org/wiki/Percent-encoding).
 
 Here is an example of the directory layout.
 

@@ -41,6 +41,14 @@ If you are submitting data to FaceBase, we recommend that you begin by reviewing
 - Enhancer (Assay): represents an enhancer reporter assay.
 - Clinical (Assay): represents clinical assays.
 
+### Vocabulary
+
+At present, vocabulary terms are managed by the Hub. If you cannot find a term
+you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).
+
+We are currently working on a major overhaul of our vocabulary terms and data structures. We will 
+update this documentation when the revised vocabulary is released on the site.
+
 ### Data types
 
 Most data files in FaceBase should be associated with a Replicate entity. If you are submitting sequencing, array, or imaging data, it must be recorded in the following classes of entities and associated with a replicate entity.
@@ -105,6 +113,8 @@ The process for submitting data will generally include the following steps (in t
 1. [Create a Dataset entry](./Create-a-Dataset)
 2. [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)
 3. [Upload data files](./Upload-Files)
+4. Review your completed datasets with your PI or Co-PIs
+5. Notify the Hub at help@facebase.org
 
-At present, vocabulary terms are managed by the Hub. If you cannot find a term
-you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).
+**IMPORtANT* Your datasets _are not released_ until the Hub reviews them and updates their release status.
+Until the Hub has released your datasets, they are not visible and usable by the public.

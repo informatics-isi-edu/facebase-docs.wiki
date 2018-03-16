@@ -54,3 +54,7 @@ For each category, add tags using the following procedure:
 
 Your new dataset record will be in the "pending" status. Learn more about
 [dataset status](./Dataset-Status).
+
+## Review
+
+Review your dataset record and then you are ready to continue to [create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates).

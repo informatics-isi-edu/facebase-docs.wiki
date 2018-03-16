@@ -47,9 +47,9 @@ Where:
 - `<experiment>` is the _local identifier_ for the experiment, e.g., `RS1234`
 - `<biosample>` is the _local identifier_ for the biosample, e.g., `RS1234_1`
 - `<#>` is the _technical_ replicate number, e.g., `1`
-- `mapping-assembly` is the reference genome mapping assembly, i.e., `mm9`, 
+- `<mapping-assembly>` is the reference genome mapping assembly, i.e., `mm9`, 
     `mm10`, `hg18`, `hg19`
-- `derived-from` is a directory using the _exact_ same name as a filename 
+- `<derived-from>` is a directory using the _exact_ same name as a filename 
     _including file extension_ from your raw images under the `img` directory, 
     e.g., `.../my-confocal-image.ome.tiff/...`.
 

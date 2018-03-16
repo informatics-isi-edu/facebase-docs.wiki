@@ -32,7 +32,7 @@ subdirectories it finds them in. Please organize your files as follows:
     seq/
         raw sequencing files (.fastq.gz)
     proc/<mapping-assembly>/
-        processed data (.bam, .bam.bai, .count, .tsv, .fastgq{.tgz|.zip})
+        processed data (.bam, .bam.bai, .count, .tsv, .fastqc{.tgz|.zip})
         track data (.bed, .bb, .bw)
     img/
         high-resolution imaging data (.nii.gz, .ome.tif[f], .aim, .tif[f], .jp[e]g)

@@ -1,8 +1,12 @@
-Create a dataset record and add tags.
+This page describes how to create a dataset record and add tags that will allow your data to show up in the filtering sidebar. 
 
 **Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _dev_ or _staging_ site for data entry.
 
-## Create the dataset record
+## 0. Make sure you are in the right authentication (Globus) group
+
+If you haven't already, read and comply with the [prerequisites for submitting data](https://github.com/informatics-isi-edu/facebase-curation/wiki#prerequisite-for-submitting-data) and make sure you have [joined your spoke project's group](https://github.com/informatics-isi-edu/facebase-curation/wiki#group-membership).
+
+## 1. Create the dataset record
 
 Begin your data submission by creating a Dataset record.
 
@@ -12,43 +16,44 @@ Begin your data submission by creating a Dataset record.
     'Data Browser' -> 'New and Pending Releases' -> '+ Create' button.
     [[images/create-dataset-link.jpeg]]
 2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
-3. Pick your Project from the drop down list. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
+3. Also note that you should be mindful when choosing the Project. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
 4. Fill in the required fields:
     [[images/create-dataset.jpeg]]
-    - Title: enter approximately one sentence of text that summarizes your data submission in a way that is meaningful to the prospective users of the data. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
-    - Description: If you are submitting a standalone dataset (i.e., not part of a series), please provide ample description of your dataset. If your dataset is part of a series please reference a description of the series if not repeated for each. Note that the field accepts text with "markdown" rendering. There are controls on the form to help you use the formatting (bold, italics, lists, etc.). The description should provide enough detail so that prospective users of the data could determine whether it may be relevant to their research questions.
-5. Click Submit (upper right hand of the form)
-6. On the confirmation page, note your Accession number as this will be required for the following steps.
+    - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
+    - _Project_: Choose your project from the dropdown list. As mentioned before, **make sure you have chosen the correct project** or will have to delete this dataset and start again.
+    - _Description_: Enter a description with enough detail so that prospective users of the data can determine whether it may be relevant to their research questions.
+        - If you are submitting a standalone dataset (i.e., not part of a series), please provide ample description of your dataset. 
+        - If your dataset is part of a series, please reference a description of the series if it is not repeated for each set. 
+        - Note that the field accepts text with "Markdown" rendering. There is a toolbar available to help you format the text (with icons for bold, italics, lists, etc.). 
+5. Click _Submit_ (upper right hand of the form)
+6. On the confirmation page, **note your Accession number as this will be required for the following steps**.
 
-## Add tags
+## 2. Add tags for filtering and search
 
 Now that you have added a new Dataset record, you should be back on the display
-page for the new Dataset. Since you are logged in as a `FaceBase Writers` you will
-see many categories of related records. These related records will start off empty
-for your new dataset.
+page for the new Dataset. Since you are logged in, you will see many categories of related records which are currently empty.
 
 At a minimum, please add tags for the following categories:
-- Experiment Type
-- Organism
+- _Experiment Type_
+- _Organism_
 
-In addition, browse the complete set of categories for which you
-may add other tags. These will improve the findability of your data. In general, your
-dataset should include as many relevant tags as possible and it is likely that it
-should have tags from these categories:
-- Age Stage
-- Phenotype
-- Anatomy
+We encourage to use as many tags as apply to make your data more discoverable. Other likely tags are:
+- _Age Stage_
+- _Phenotype_
+- _Anatomy_
+- _Gene_ 
 
 [[images/create-dataset-add-tags.jpeg]]
 
 For each category, add tags using the following procedure:
-1. Scroll down the Dataset record page to the category.
-2. Click the "Add" link on the right hand side of the category heading.
+
+1. Scroll down to the category.
+2. Click the _Add_ link on the right hand side of the category heading.
 3. A modal dialog window will open and overlay the page.
 4. Scroll through the list and/or search for terms, and note that pagination buttons
    (previous/next) may be found at the bottom of the modal window.
-5. Check the checkbox next to each term that applies to your dataset.
-6. Click submit.
+5. Click the checkbox next to each term that applies to your dataset.
+6. Click _Submit_ at the upper right corner of the modal window.
 7. Confirm that your tags appear on the dataset page. If you do not see the tags
    that you just added, refresh your browser page.
 
@@ -57,4 +62,4 @@ Your new dataset record will be in the "pending" status. Learn more about
 
 ## Review
 
-Review your dataset record and then you are ready to continue to [create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates).
+Review your dataset record and then you are ready to continue to the next phase: [creating Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates).

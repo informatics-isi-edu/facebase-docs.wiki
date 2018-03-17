@@ -18,7 +18,9 @@ Begin your data submission by creating a Dataset record.
 2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
 3. Also note that you should be mindful when choosing the Project. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
 4. Fill in the required fields:
+    
     [[images/create-dataset.jpeg]]
+    
     - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
     - _Project_: Choose your project from the dropdown list. As mentioned before, **make sure you have chosen the correct project** or will have to delete this dataset and start again.
     - _Description_: Enter a description with enough detail so that prospective users of the data can determine whether it may be relevant to their research questions.
@@ -37,7 +39,7 @@ At a minimum, please add tags for the following categories:
 - _Experiment Type_
 - _Organism_
 
-We encourage to use as many tags as apply to make your data more discoverable. Other likely tags are:
+We encourage you to use as many tags as apply to make your data more discoverable. Other likely tags are:
 - _Age Stage_
 - _Phenotype_
 - _Anatomy_

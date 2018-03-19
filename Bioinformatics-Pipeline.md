@@ -1,8 +1,15 @@
+## Aim
 
+Provide a common bioinformatics pipeline for RNA-Seq and ChiP-Seq data that will allow for cross-comparison of and integration with datasets across spokes.
+
+## Team
+
+Visel Lab: Axel Visel, Matt Blow, Diane Dickel, Remo Monti, Iros Barozzi, Cailyn Spurrell, 
+Hub: Rob Schuler, Alejandro Bugocov, Paul Thomas, Huaiyu Mi, Carl Kesselman, Cris Williams
 
 Axel Visel's lab will process all chip-seq and rna-seq data in FaceBase through the ENCODE pipelines on dnaNExus.
 
-**Currently:** Running a pilot project with sample data to get specific output and metadata needed.
+**Currently:** Getting ready to run first true test week of 3/19/18.
 
 ## Minimum Metadata Requirements
 
@@ -25,3 +32,23 @@ Axel Visel's lab will process all chip-seq and rna-seq data in FaceBase through 
 |  Replicate grouping | Sample/Datasetnaming scheme that clearly identifies which replicates go together, e.g. “…_Rep1, …Rep2,etc” |
 |  Reference genome | Mouse: mm10 Human: hg19 (then perform liftover in parallel to hg38) |
 |  Reference gene set | Latest GENCODE reference release |
+
+### Processing files estimate (from July 2017)
+
+Processing needs:
+
+RNA-Seq
+* 344 published
+* 184 pending
+* Total: 528
+
+ChiP-Seq
+* 40 published
+* 90 pending
+* Total: 130
+
+Another view of the files estimate by project:
+
+|  **Project** | **Sequencing** | **Published** | **Pending** |
+|  :------ | :------ |  :------ | :------ |
+|   |  |  |  |

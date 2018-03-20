@@ -9,3 +9,14 @@
 * [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)
 * [Upload data files](./Upload-Files)
 
+## More Data Howtos
+
+* [Define Surface Model](./Define-Surface-Model)
+* [Linking Thumbnails to Files](./Editing:-Linking-Thumbnails-to-Files)
+* [Updating Dataset Status](./Dataset-Status)
+* [Bulk Download of Files](./Bulk-download-of-files)
+
+## Working Groups
+
+* [Bioinformatics Pipeline](./Bioinformatics-Pipeline)
+

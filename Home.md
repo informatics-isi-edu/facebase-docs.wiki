@@ -8,8 +8,6 @@ See this [Issue Tracker](https://github.com/informatics-isi-edu/facebase-curatio
 
 For issues or questions, please contact [FaceBase Help](mailto:help@facebase.org).
 
-Data Submission Key Concepts - READ THIS FIRST before you start submitting your data. Here we go over the data model and data types.
-
 ## Submitting and Curating Data
 
 * [Key Concepts](./Data-Submission-Key-Concepts) - READ THIS FIRST before you start submitting your data.

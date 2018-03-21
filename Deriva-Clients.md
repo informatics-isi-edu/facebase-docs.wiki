@@ -11,7 +11,7 @@ desktop clients and command-line interface clients.
     - deriva-upload-cli: a command-line utility for uploading data files.
     - deriva-download-cli: a command-line utility for downloading data files.
 
-### Which client to install and use?
+#### Which client to install and use?
 
 - If you are submitting data to FaceBase, and your files are accessible to your desktop computer:
     - Install DERIVA-Upload on your desktop computer
@@ -21,6 +21,13 @@ desktop clients and command-line interface clients.
 
 ## Installing DERIVA-Auth and/or DERIVA-Upload (Desktop clients)
 
+The DERIVA-Upload and DERIVA-Auth clients are packaged as apps for Mac and Windows computers.
+
+#### System Requirements
+- macOS, or
+- Windows
+
+#### Installation steps
 1. Go to the [Deriva Authentication Agent and Upload Utility (0.4.4)](https://github.com/informatics-isi-edu/deriva-qt/releases/tag/0.4.4) release page.
 2. Download the `DERIVA-Upload-0.4.4-{osx|win}.zip` and/or
     `DERIVA-Auth-0.4.4-{osx|win}.zip` file for your platform (Windows or macOS).
@@ -36,15 +43,13 @@ confirm that you want to open the application.
 
 ## Installing DERIVA Python (CLI utilities)
 
-The `deriva-upload-cli` and `deriva-download-cli` are installed using the Python
-`pip` utility. The CLI tools come in the `deriva-py` Python software package.
+The `deriva-upload-cli` and `deriva-download-cli` are installed from their Python `deriva-py`software source package.
 
-#### System Requirements:
-- [Python 3.5+](https://www.python.org/downloads/),
-- `pip` (installed with Python 3.4 and above, by default),
-- (Linux users only) `python3-devel` package should be installed for your Linux distro,
-- a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended).
+#### System Requirements
+- [Python 2.7+ or 3.x](https://www.python.org/downloads/), which is usually installed by default on macOS or Linux based systems;
+- [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended but not required).
 
+#### Installation steps
 1. Go to the [DERIVA Python (0.4.4)](https://github.com/informatics-isi-edu/deriva-py/releases/tag/0.4.4)
     release page.
 2. Download the 'Source code' package of your choice (.zip or .tar.gz)
@@ -63,6 +68,7 @@ The `deriva-upload-cli` and `deriva-download-cli` are installed using the Python
     (deriva-env) $ cd deriva-py-0.4.4
     (deriva-env) $ pip install .
     ```
+    - if you do not have `pip`, you could run `python setup.py install` instead.
 
 ## Authentication Tokens
 

@@ -47,16 +47,16 @@ Where:
 - `<experiment>` is the _local identifier_ for the experiment, e.g., `RS1234`
 - `<biosample>` is the _local identifier_ for the biosample, e.g., `RS1234_1`
 - `<#>` is the _technical_ replicate number, e.g., `1`
-- `<mapping-assembly>` is the reference genome mapping assembly, i.e., `mm9`, 
+- `<mapping-assembly>` is the reference genome mapping assembly, i.e., `mm9`,
     `mm10`, `hg18`, `hg19`
-- `<derived-from>` is a directory using the _exact_ same name as a filename 
-    _including file extension_ from your raw images under the `img` directory, 
+- `<derived-from>` is a directory using the _exact_ same name as a filename
+    _including file extension_ from your raw images under the `img` directory,
     e.g., `.../my-confocal-image.ome.tiff/...`.
 
 **NOTE** it is generally advised to avoid _special characters_ in your filenames like
 `;`, `#`, spaces `' '`, `$`, etc. These have to be converted into what is known as
 `%`-encodings per the Web standards. In general, we believe we are able to support
-special characters, but this can be a source of confusion and errors at times. For 
+special characters, but this can be a source of confusion and errors at times. For
 more information, see this [Wikipedia article on Percent-encoding](https://en.wikipedia.org/wiki/Percent-encoding).
 
 Here is an example of the directory layout.
@@ -141,13 +141,13 @@ deriva without using a virtual environment but it is our recommendation that you
 If there are any errors, they should be reported in the status panel beneath the
 file listing panel.
 
-## Upload your files with a command-line inteface
+## Upload your files with a command-line interface
 
 In some cases you may want to upload data from a headless server. For this
 situation, you may use the `deriva-upload-cli` which is a command-line client (CLI)
 that performs the same operations as the `DERIVA-Upload` application. The CLI,
 however, requires that you establish a bearer token using an authentication agent
-`DERIVA-Auth`. 
+`DERIVA-Auth`.
 
 **IMPORTANT** You must run `DERIVA-Auth` on your local desktop or laptop, establish
 the token, and run the `deriva-upload-cli` on your remote headless server. A caveat
@@ -198,22 +198,22 @@ From the command-line of your host, you will run a command like this:
 ## Review the uploaded files
 
 Return to the FaceBase site to your Dataset record. Drill down through the Experiments
-and Replicates in order to see the data files that you have uploaded. Make sure that 
+and Replicates in order to see the data files that you have uploaded. Make sure that
 their metadata are correct. For example, if you uploaded raw sequencing files, make sure
-that the "paired" and "read" attributes are correct in the metadata seen on the site. 
-If they are incorrect, click the 'edit' icon, correct the attribute, and 'Submit' the 
+that the "paired" and "read" attributes are correct in the metadata seen on the site.
+If they are incorrect, click the 'edit' icon, correct the attribute, and 'Submit' the
 updated record.
 
 ### Display of thumbnails
 
 If you uploaded thumbnails, and you want those thumbnails to appear on the main page
-of your dataset, find the thumbnail record, edit it, and set the "Show In Dataset" 
+of your dataset, find the thumbnail record, edit it, and set the "Show In Dataset"
 attribute to "True".
 
 ### Display of surface models
 
-If you uploaded 3D model mesh objects (.obj.gz) and you want to display a 3D model on 
-the dataset page, follow the instructions to [define surface models](./Define-Surface-Model). 
+If you uploaded 3D model mesh objects (.obj.gz) and you want to display a 3D model on
+the dataset page, follow the instructions to [define surface models](./Define-Surface-Model).
 
 ### Display of Genome Browser tracks
 

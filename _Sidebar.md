@@ -16,6 +16,10 @@
 * [Updating Dataset Status](./Dataset-Status)
 * [Bulk Download of Files](./Bulk-Download)
 
+## Tools
+
+* [DERIVA Clients](./Deriva-Clienets)
+
 ## Working Groups
 
 * [Bioinformatics Pipeline](./Bioinformatics-Pipeline)

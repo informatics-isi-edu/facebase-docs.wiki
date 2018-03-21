@@ -18,9 +18,8 @@
 
 ## Tools
 
-* [DERIVA Clients](./Deriva-Clienets)
+* [DERIVA Clients](./Deriva-Clients)
 
 ## Working Groups
 
 * [Bioinformatics Pipeline](./Bioinformatics-Pipeline)
-

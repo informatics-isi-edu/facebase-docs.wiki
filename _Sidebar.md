@@ -14,7 +14,7 @@
 * [Define Surface Model](./Define-Surface-Model)
 * [Linking Thumbnails to Files](./Editing:-Linking-Thumbnails-to-Files)
 * [Updating Dataset Status](./Dataset-Status)
-* [Bulk Download of Files](./Bulk-download-of-files)
+* [Bulk Download of Files](./Bulk-Download)
 
 ## Working Groups
 

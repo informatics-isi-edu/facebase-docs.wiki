@@ -1,6 +1,5 @@
-You must first create a dataset and describe the experiments, biosamples, and
-replicates used for that dataset. Once you have completed those steps you may
-upload data files.
+You must first [create a dataset](Create-a-Dataset) and [describe the experiments, biosamples, and
+replicates](Describe-Experiments,-Biosamples,-and-Replicates) used for that dataset. Once you have completed those steps you may upload data files.
 
 The steps will generally follow:
 1. organize your files into a specific directory hierarchy

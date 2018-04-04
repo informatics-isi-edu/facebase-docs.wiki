@@ -39,6 +39,8 @@ subdirectories it finds them in. Please organize your files as follows:
         3D model mesh objects (.obj.gz)
     thumb/<derived-from>/
         low-resolution "thumbnail" images (.jp[e]g, .png)
+    array/
+        microarray data (.CEL.gz)
 ```
 
 Where:

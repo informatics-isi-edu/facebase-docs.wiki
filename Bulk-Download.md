@@ -17,7 +17,25 @@ and ChIP-seq datasets.
     them
 5. Pass the cookie during your cURL request to access files.
     ```
-    $ deriva-download-cli --catalog 1 www.facebase.org fb-seq-download.json <output-dir> accession=<dataset>
+    $ deriva-download-cli --catalog 1 www.facebase.org fb-seq-bag.json <output-dir> accession=<dataset>
     ```
     - where `<output-dir>` is the directory under which the downloaded files will be stored
     - and where `<dataset>` is the dataset "accession number" (e.g., 'FB00000123')
+
+## Download One Seq Experiment
+
+To download all of the sequencing data for one experiment, instead of the entire dataset, use the following
+specification files.
+
+- [RNA-seq experiments](./fb-rna-seq-exp-bag.json)
+- [ChIP-seq experiments](./fb-chip-seq-exp-bag.json)
+
+Use the command described above but add `experiment=<experiment_RID>` to the commands. For example:
+
+```
+$ deriva-download-cli --catalog 1 www.facebase.org fb-rna-seq-exp-bag.json <output-dir> accession=<dataset> experiment=<experiment_RID>
+```
+
+Note that if you attempt to download RNA-seq data from an experiment that has only ChIP-seq data the command will 
+terminate in an error.
+

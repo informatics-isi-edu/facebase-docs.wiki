@@ -3,7 +3,10 @@
     "bag_name": "FaceBase-Seq-Bag",
     "bag_metadata": {
       "Source-Organization": "FaceBase 2 Coordinating Center"
-    }
+    },
+    "bag_algorithms": [
+        "md5"
+    ]
   },
   "catalog": {
     "queries": [

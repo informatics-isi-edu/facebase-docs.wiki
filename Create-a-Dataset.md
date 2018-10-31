@@ -13,7 +13,7 @@ Begin your data submission by creating a Dataset record.
 1. Go to the [Dataset Create Form](https://www.facebase.org/data/recordedit/#1/isa:dataset)
     - If you are not logged in, you will be redirected through the login flow.
     - You can also get to the Dataset Create Form from 'www.facebase.org' ->
-    'Data Browser' -> 'New and Pending Releases' -> '+ Create' button.
+    'Data Browser' -> 'Datasets' -> 'All Datasets' -> '+ Create' button.
     [[images/create-dataset-link.jpeg]]
 2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
 3. Also note that you should be mindful when choosing the Project. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
@@ -59,7 +59,7 @@ For each category, add tags using the following procedure:
 7. Confirm that your tags appear on the dataset page. If you do not see the tags
    that you just added, refresh your browser page.
 
-Your new dataset record will be in the "pending" status. Learn more about
+Your new dataset is only visible to you and other members of your project until it is released by the Hub. Learn more about
 [dataset status](./Dataset-Status).
 
 ## Review

@@ -44,7 +44,3 @@ any "special characters" in mesh file names until further notice.
 
 To review your entry, you will need to go back to the Dataset page. You may
 need to refresh the page for the changes to take effect.
-
-**Known issue**: At the moment, there is a known limitation of the system that
-may prevent your model from showing up immediately. A fix is in the pipeline
-and the problem will be resolved in the coming weeks.

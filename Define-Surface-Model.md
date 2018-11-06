@@ -40,6 +40,19 @@ any "special characters" in mesh file names until further notice.
       rendering and you should report problems to us if you encounter them.
 5. Click 'Submit Data'
 
+## Add landmark points to your meshes
+
+1. Go to your Mesh Data element that you want to add the landmark points to. (You can go to your mesh data element by clicking the eye icon in the list of Mesh Data elements of the Experiment page.)
+2. In the Mesh Data page click the "Add" link to the right of the Landmark section. 
+3. In the Landmark Create Record page enter:
+     - A Label for the landmark point. This will be the label displayed for the point in the mesh viewer.
+     - The Point X, Point Y and Point Z coordinates of the landmark point. This are represented as float values and you can enter as many decimal places as required by your model. This values don't have any units and should be in the same unit conversion factor as your mesh data. 
+4. Enter a Radius value for the size of the sphere representing the landmark point in the mesh viewer. The default value of 0.1 is typically fine but you can adjust it depending on your mesh values. 
+5. Enter the Color R, Color G and Color B values to adjust the color of the landmark point in the mesh viewer. The default values are (255,0,0) which will produce a red point.
+6. Optionally you can also enter an Anatomy value associate to the landmark point. 
+7. If you only need to add a single point to your mesh you can press the "Submit" button in the top-right corner and your point will be added to your mesh and shown in the mesh display if the "Show Landmarks" button is clicked in the top menu of the mesh viewer. 
+8. If you want to add additional landmark point, click the "+" button in the top-right corner to add one more point with all values replicated from the original point. Edit only the fields that differentiate this point from the previous one, e.g., Label and X, Y and Z coordinates. You can repeat this process to add as many new point as needed. When done editing all the new points, click the "Submit" button in the top-right corner and your points will be added to your mesh and shown in the mesh display if the "Show Landmarks" button is clicked in the top menu of the mesh viewer. (Even though you can add up to 200 points at a time this way, we recommend that you repeat this procedure at about 10 or 15 at a time)
+
 ## Review your new surface model
 
 To review your entry, you will need to go back to the Dataset page. You may

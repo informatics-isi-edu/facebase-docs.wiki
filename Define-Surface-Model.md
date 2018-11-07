@@ -24,6 +24,23 @@ any "special characters" in mesh file names until further notice.
     - You can always come back and edit these values.
 5. Click 'Submit Data'
 
+## Creating meshes and landmarks for upload
+
+The following tutorial for Avizo 9.5 should help you to generate meshes and landmarks that are commensurate with each other and will display accurately in the mesh viewer.
+
+1. Open the microCT scan (Nifti or DICOM) and create a 3D Isosurface view.
+2. From the Isosurface view, create an extracted surface file.
+3. Choose surface view for the extracted surface. Click on surface view.
+4. Expand Buffer in the Properties Windows.
+5. Select Draw under Buffer to isolate the bone of interest in the 3D surface view. Important note: one must create a new extracted surface from the bone of interest again at this stage.
+6. Export the newly extracted surface as Wavefront (.obj).
+7. From the extracted surface file (step 2), repeat isolating other bones of interest (step 5).
+8. To add a landmark, open Slice from the root file (in step 1).
+9. In the Properties Windows, expand Plane Definition and select Show Dragger from Option.
+10. Drag the center of the planes (red dot) to the landmark of interest. XYZ coordinates (appear as Plane Point under Plane Definition) will change accordingly.
+11. Record the XYZ coordinates. See image.
+12. Repeat steps 10-11 for other landmarks.
+
 ## Add meshes to your model
 
 1. Go to your 3D Surface Model page. If you just followed the instructions

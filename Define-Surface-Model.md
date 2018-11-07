@@ -23,7 +23,7 @@ Avizo 9.5 is able to generate meshes and landmarks that are commensurate with ea
 8. To add a landmark, open Slice from the root file (in step 1).
 9. In the Properties Windows, expand Plane Definition and select Show Dragger from Option.
 10. Drag the center of the planes (red dot) to the landmark of interest. XYZ coordinates (appear as Plane Point under Plane Definition) will change accordingly.
-11. Record the XYZ coordinates. See image.
+11. Record the XYZ coordinates.
 12. Repeat steps 10-11 for other landmarks.
 
 ## Create the model record

@@ -50,12 +50,12 @@ The `deriva-upload-cli` and `deriva-download-cli` are installed from their Pytho
 - [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended but not required).
 
 #### Installation steps
-1. Go to the [DERIVA Python (0.4.4)](https://github.com/informatics-isi-edu/deriva-py/releases/tag/0.4.4)
+1. Go to the [DERIVA Python (facebase-20181205.1)](https://github.com/informatics-isi-edu/deriva-py/releases/tag/facebase-20181205.1)
     release page.
 2. Download the 'Source code' package of your choice (.zip or .tar.gz)
 3. Unzip it, for example
     ```
-    $ tar zxf 0.4.4.tar.gz
+    $ tar zxf facebase-20181205.1.tar.gz
     ```
 4. If you are using a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html),
     activate it now. Here we assume you have created a virtual environment named

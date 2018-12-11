@@ -2,11 +2,11 @@
 
 Bulk download of data from FaceBase is primarily supported by the "Export -> BAG"
 functionality on the FaceBase site. The instructions provided here are intended
-only for bulk download of sequencing data as required by the Hubs partners that
-currently operate the Bioinformatics Pipeline.
+only for bulk download of sequencing data as required by the Hub and our partners 
+that operate the Bioinformatics Pipeline.
 
 With these instructions, you may download all of the raw sequencing data files
-(.fastq.gz) for RNA-seq and ChIP-seq datasets.
+(fastq) for RNA-seq and ChIP-seq experiments, on a per dataset basis.
 
 1. You must have a FaceBase User account
     - Go to [FaceBase](www.facebase.org) and sign up

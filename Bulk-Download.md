@@ -1,7 +1,12 @@
 ## Bulk Download of Sequencing Data
 
-You may download all of the raw sequencing data files (.fastq.gz) for RNA-seq
-and ChIP-seq datasets.
+Bulk download of data from FaceBase is primarily supported by the "Export -> BAG"
+functionality on the FaceBase site. The instructions provided here are intended
+only for bulk download of sequencing data as required by the Hubs partners that
+currently operate the Bioinformatics Pipeline.
+
+With these instructions, you may download all of the raw sequencing data files
+(.fastq.gz) for RNA-seq and ChIP-seq datasets.
 
 1. You must have a FaceBase User account
     - Go to [FaceBase](www.facebase.org) and sign up
@@ -17,25 +22,7 @@ and ChIP-seq datasets.
     them
 5. Pass the cookie during your cURL request to access files.
     ```
-    $ deriva-download-cli --catalog 1 www.facebase.org fb-seq-bag.json <output-dir> dataset=<dataset_RID>
+    $ deriva-download-cli www.facebase.org fb-seq-bag.json <output-dir> dataset=<dataset_RID>
     ```
     - where `<output-dir>` is the directory under which the downloaded files will be stored
     - and where `<dataset_RID>` is the dataset "RID" (e.g., 'TMJ')
-
-## Download One Seq Experiment
-
-To download all of the sequencing data for one experiment, instead of the entire dataset, use the following
-specification files.
-
-- [RNA-seq experiments](./fb-rna-seq-exp-bag.json)
-- [ChIP-seq experiments](./fb-chip-seq-exp-bag.json)
-
-Use the command described above but use `experiment=<experiment_RID>`, where `experiment_RID` is the experiment's "RID" identifier. For example:
-
-```
-$ deriva-download-cli --catalog 1 www.facebase.org fb-rna-seq-exp-bag.json 340E_seq/ experiment=340E
-```
-
-Note that if you attempt to download RNA-seq data from an experiment that has only ChIP-seq data the command will 
-terminate in an error.
-

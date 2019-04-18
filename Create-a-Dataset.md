@@ -4,7 +4,7 @@ This page describes how to create a dataset record and add tags that will allow 
 
 ## 0. Make sure you are in the right authentication (Globus) group
 
-If you haven't already, read and comply with the [prerequisites for submitting data](https://github.com/informatics-isi-edu/facebase-curation/wiki#prerequisite-for-submitting-data) and make sure you have [joined your spoke project's group](Data-Submission-Process#group-membership).
+If you haven't already, read and comply with the [prerequisites for submitting data](Data-Submission-Process#prerequisite-for-submitting-data) and make sure you have [joined your spoke project's group](Data-Submission-Process#group-membership).
 
 ## 1. Create the dataset record
 

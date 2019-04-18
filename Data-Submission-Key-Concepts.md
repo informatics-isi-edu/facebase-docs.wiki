@@ -14,6 +14,8 @@ if you have restricted data that is of interested to FaceBase, please [contact u
 
 For sequencing experiments involving human subjects data (even if your IRB classifies it as open data), you must only submit your raw sequencing data (i.e., fastq files) through the human subjects data submission protocol. However, you may submit your track data files that contain _only_ frequencies or genomic positions through the online tools for display in our genome browser.
 
+If you have already deposited your data at dbGaP, or another similar repository, you should include the dbGaP accession numbers for the relevant data in the Description field of your Dataset entries on FaceBase.
+
 ### Supported experiment types
 
 FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/data/recordset/#1/isa:experiment_type@sort(term))
@@ -54,6 +56,10 @@ Most data files in FaceBase should be associated with a Replicate entity. If you
 Finally, the site allows for an "other" or "generic" files category for the dataset. However, this is only to be used for data files that fall outside of the above categories. Please do not submit any of the above data types in this general "file" category. For example, a good use for the generic file category is a spreadsheet that gives additional measures about your imaging or sequencing experiment that are relevant across your entire dataset and are not specific to any one experiment or replicate or file.
 
 Thumbnails can also be uploaded and displayed directly on the main page of your dataset. In order for a thumbnail to appear on the main page of your dataset, you need to reference your dataset from the thumbnail record's "dataset" field *and* you need to set the "Show On Dataset" field to "True."
+
+### References to External Data and Visualization
+
+For some types of Datasets, such as Genome Wide Association Studies (GWAS), it may be appropriate to include references to external sources of data and visualization. For example, a GWAS study may have produced or reused genomic data submitted to dbGaP, in addition derived results would have been generated from the original data, and the derived data may have been submitted to [LocusZoom](http://locuszoom.org/) for online visualization. In cases such as these, you should enter a Dataset with a clear Description of the data and a thorough Study Design. You should provide accession numbers to data at external repositories (e.g., dbGaP) and Web references to the visualizations of your data using the `[label](url)` syntax available in the Description field; e.g., `[View results for ABC](https://example.org/to/abc)`. By following these guidelines, users of your data will be able to find your datasets on FaceBase and then navigate to the visualization interface for your data.
 
 ### Data sharing policy
 

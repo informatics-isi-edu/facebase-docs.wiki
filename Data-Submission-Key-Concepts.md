@@ -18,7 +18,7 @@ If you have already deposited your data at dbGaP, or another similar repository,
 
 ### Supported experiment types
 
-FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/data/recordset/#1/isa:experiment_type@sort(term))
+FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name))
 
 ### Data model
 

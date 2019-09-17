@@ -1,6 +1,4 @@
-# FaceBase Hub pipeline v1.0
-
-## Aim
+## Overview
 
 Provide a common bioinformatics pipeline for RNA-Seq and ChiP-Seq data that will allow for cross-comparison of and integration with datasets across spokes.
 

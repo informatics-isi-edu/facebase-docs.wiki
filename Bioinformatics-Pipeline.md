@@ -15,12 +15,12 @@ Provide a common bioinformatics pipeline for RNA-Seq and ChiP-Seq data that will
 
 This pipeline adopts (without modification) the ENCODE Uniform Processing Pipelines on the DNAnexus cloud hosted service. The workflows and reference data may be found on DNAnexus.
 
-### Workflows
+### DNAnexus Workflows
 
 * ENCODE Uniform Processing Pipeline - RNA-seq
 * ENCODE Uniform Processing Pipeline - ChIP-seq2
 
-### Reference Data
+### DNAnexus Reference Data
 
 * ENCODE Uniform Processing Pipeline - mm10
 * ENCODE Uniform Processing Pipeline - hg19

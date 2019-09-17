@@ -18,7 +18,11 @@ This pipeline adopts (without modification) the ENCODE Uniform Processing Pipeli
 ### DNAnexus Workflows
 
 * ENCODE Uniform Processing Pipeline - RNA-seq
+  - ENCODE RNA-Seq (Long) Pipeline - 1 (single-end) replicate - `workflow-FFBQv4j0jK87xQzX0vF6gBPg`
+  - ENCODE RNA-Seq (Long) Pipeline - 1 (paired-end) replicate - `workflow-FFBQv4j0jK87xQzX0vF6gBPx`
 * ENCODE Uniform Processing Pipeline - ChIP-seq2
+  - ENCODE histone ChIP-seq Unary Control Unreplicated - `workflow-F7KQY800VBPxvJ6y0ZZzKpYG`
+  - ENCODE TF ChIP-seq Unary Control Unreplicated - `workflow-F7KQY2j0VBPxvJ6y0ZZzKpY6`
 
 ### DNAnexus Reference Data
 

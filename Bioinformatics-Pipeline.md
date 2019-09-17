@@ -86,7 +86,7 @@ The data export is structured as:
                           {dataset_RID}-RNA-Seq.json   # RNA-seq metadata
                           {dataset_RID}-ChIP-Seq.json  # ChIP-seq metadata
                           {replicate_RID}/seq/
-                                              {filename.fastq.gz ...}  # data
+                                              {filename}.fastq.gz...  # data
 ```
 
 ### Import from Pipeline
@@ -99,7 +99,7 @@ For import of data _from_ the pipeline back _to_ the FaceBase data catalog, data
                            {replicate_RID}/
                                            proc/
                                                 {mapping_assembly}/
-                                                                   {files...}
+                                                                   {filename.ext}...
 ```
 
 For data processed by the FaceBase hub v1.0 the `pipeline_RID` must be `1-3YNY` which is the stable record identifier for the protocol record in the data catalog. The `replicate_RID` must match the input data `replicate_RID`. The `mapping_assembly` must be a supported reference genome using the UCSC identifier format (e.g., `mm10`, `hg19`).

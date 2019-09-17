@@ -25,7 +25,13 @@ This pipeline adopts (without modification) the ENCODE Uniform Processing Pipeli
 ### DNAnexus Reference Data
 
 * ENCODE Uniform Processing Pipeline - mm10
+  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BZGy9600P1JfFx5G0Zv7bzfj`: mm10_male_M4_ERCC_starIndex.tgz
+  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-Bv77qQ00Qy5JK0kVkVxJ83q3`: mm10_no_alt.chrom.sizes
+  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BX3bGBj0FkxFVqpKyVjx070v`: mm10_male_M4_ERCC_rsemIndex.tgz
 * ENCODE Uniform Processing Pipeline - hg19
+  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BZGykk00Q72fkFvf54vB0Zzj`: hg19_male_v19_ERCC_starIndex.tgz 
+  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BP4pGg00Qy57pYPx35BQ02f3`: male.hg19.chrom.sizes
+  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BV59gF80Bg5Y6qyGyvY37fXg`: hg19_male_v19_ERCC_rsemIndex.tgz
 
 ## Metadata Requirements
 

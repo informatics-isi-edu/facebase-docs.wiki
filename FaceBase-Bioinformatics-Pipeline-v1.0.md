@@ -2,7 +2,7 @@
 
 Provide a common bioinformatics pipeline for RNA-Seq and ChiP-Seq data that will allow for cross-comparison of and integration with datasets across spokes.
 
-## Team
+## Contributors
 
 * Hub: Rob Schuler, Alejandro Bugocov, Paul Thomas, Huaiyu Mi, Carl Kesselman, Cris Williams
   - Responsible for FaceBase 2 Hub data model, data exchange format, data export/import tools, data curation and quality control of dataset submissions.

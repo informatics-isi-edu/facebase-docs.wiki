@@ -77,7 +77,7 @@ Data are exchange between the Hub and the Pipeline by staging data on a pipeline
 
 ### Export to Pipeline
 
-Data are exported from the Hub in a semantic bundling BDBag format following the instructions for [bulk download of raw sequencing data](./Bulk-Download).
+Data are exported from the Hub in a semantic bundling BDBag format following the instructions for [bulk download of raw sequencing data](./Bulk-Download). The pipeline accepts pairs of raw sequencing data files in `fastq` (gzipped) format, which may be single or paired ended and for RNA-seq may be stranded or non-stranded.
 
 The data export is structured as:
 ```
@@ -103,6 +103,8 @@ For import of data _from_ the pipeline back _to_ the FaceBase data catalog, data
 ```
 
 For data processed by the FaceBase hub v1.0 the `pipeline_RID` must be `1-3YNY` which is the stable record identifier for the protocol record in the data catalog. The `replicate_RID` must match the input data `replicate_RID`. The `mapping_assembly` must be a supported reference genome using the UCSC identifier format (e.g., `mm10`, `hg19`).
+
+The following output files are ingested from the pipeline: `bam` (and `bai`), `count`, various `tsv`, `fastqc`, `broadPeak`, `gappedPeak`, and `narrowPeak` data files.
 
 ## Processed files estimate
 

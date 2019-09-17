@@ -35,6 +35,8 @@ For RNA-Seq data processing the following metadata are required.
 
 |  **Field** | **Description** |
 |  :------ | :------ |
+|  Filename | Filename of the raw sequencing data |
+|  URL | Source URL for the data |
 |  Experiment | Experiment (identified by RID) to which the replicate and therefore the data belong. |
 |  Replicate | Replicate (identified by RID) to which the sequencing file belongs. |
 |  Species | Mus musculus / Homo sapiens |
@@ -47,6 +49,8 @@ For ChIP-Seq data processing the following metadata are required.
 
 |  **Field** | **Description** |
 |  :------ | :------ |
+|  Filename | Filename of the raw sequencing data |
+|  URL | Source URL for the data |
 |  Experiment | Experiment (identified by RID) to which the replicate and therefore the data belong. |
 |  Replicate | Replicate (identified by RID) to which the sequencing file belongs. |
 |  Species | Mus musculus / Homo sapiens |
@@ -67,6 +71,39 @@ The following metadata are built into the management scripts and therefore do no
 
 While the workflows and reference data are used without modification, the FaceBase Hub uses additional scripts to manage the process of extraction, job submission, and publication of results. These scripts are versioned in the FaceBase repository: https://github.com/informatics-isi-edu/facebase-dnanexus (private).
 
-## Processed files estimate (from July 2017)
+## Data Exchange
 
-The pipeline was used to process approximately 528 RNA-Seq experiments and 130 ChIP-Seq experiments.
+Data are exchange between the Hub and the Pipeline by staging data on a pipeline management node (using the pipeline management software referenced above).
+
+### Export to Pipeline
+
+Data are exported from the Hub in a semantic bundling BDBag format following the instructions for [bulk download of raw sequencing data](./Bulk-Download).
+
+The data export is structured as:
+```
+{bundledir}/
+            {dataset_RID}/
+                          {dataset_RID}-RNA-Seq.json   # RNA-seq metadata
+                          {dataset_RID}-ChIP-Seq.json  # ChIP-seq metadata
+                          {replicate_RID}/seq/
+                                              {filename.fastq.gz ...}  # data
+```
+
+### Import from Pipeline
+
+For import of data _from_ the pipeline back _to_ the FaceBase data catalog, data are organized in the following structure and the `deriva-upload[-cli]` is used to extract metadata and re-integrate the data into the data catalog.
+
+```
+{bundledir}/
+            {pipeline_RID}/
+                           {replicate_RID}/
+                                           proc/
+                                                {mapping_assembly}/
+                                                                   {files...}
+```
+
+For data processed by the FaceBase hub v1.0 the `pipeline_RID` must be `1-3YNY` which is the stable record identifier for the protocol record in the data catalog. The `replicate_RID` must match the input data `replicate_RID`. The `mapping_assembly` must be a supported reference genome using the UCSC identifier format (e.g., `mm10`, `hg19`).
+
+## Processed files estimate
+
+As of early 2019, the pipeline was used to process approximately 528 RNA-Seq experiments and 130 ChIP-Seq experiments.

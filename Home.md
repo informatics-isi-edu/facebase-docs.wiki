@@ -25,4 +25,4 @@ For issues or questions, please contact [FaceBase Help](mailto:help@facebase.org
 
 ## Working Groups
 
-* [Bioinformatics Pipeline](./Bioinformatics-Pipeline)
+* [Bioinformatics Pipeline](./FaceBase-Bioinformatics-Pipeline-v1.0)

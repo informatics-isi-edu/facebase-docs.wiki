@@ -9,29 +9,38 @@ Provide a common bioinformatics pipeline for RNA-Seq and ChiP-Seq data that will
 * Visel Lab: Axel Visel, Matt Blow, Diane Dickel, Remo Monti, Iros Barozzi, Cailyn Spurrell
   - Responsible for establishing the FaceBase 2 Bioinformatics pipeline using ENCODE Uniform Processing Pipelines on the DNAnexus cloud hosted service and for operation the pipeline to (re)process FaceBase 2 RNA-Seq and ChIP-Seq datasets.
 
-## Workflows and Reference Data
+## Pipelines and Reference Data
 
-This pipeline adopts (without modification) the ENCODE Uniform Processing Pipelines on the DNAnexus cloud hosted service. The workflows and reference data may be found on DNAnexus.
+This pipeline adopts (without modification) the ENCODE Uniform Processing Pipelines on the DNAnexus cloud hosted service. The workflows and reference data may be found on DNAnexus. Identifiers for pipelines/workflows and reference data on DNAnexus are given in the form `project-NNNN:[workflow|file]-MMMMM`.
 
-### DNAnexus Workflows
+### Data Processing Pipelines
 
-* ENCODE Uniform Processing Pipeline - RNA-seq
-  - ENCODE RNA-Seq (Long) Pipeline - 1 (single-end) replicate - `workflow-FFBQv4j0jK87xQzX0vF6gBPg`
-  - ENCODE RNA-Seq (Long) Pipeline - 1 (paired-end) replicate - `workflow-FFBQv4j0jK87xQzX0vF6gBPx`
-* ENCODE Uniform Processing Pipeline - ChIP-seq2
-  - ENCODE histone ChIP-seq Unary Control Unreplicated - `workflow-F7KQY800VBPxvJ6y0ZZzKpYG`
-  - ENCODE TF ChIP-seq Unary Control Unreplicated - `workflow-F7KQY2j0VBPxvJ6y0ZZzKpY6`
+* RNA-seq (Single-end) processing pipeline
+  - ENCODE pipeline ID: ENCPL002LSE
+  - DNAnexus pipeline name: ENCODE RNA-Seq (Long) Pipeline - 1 (single-end) replicate
+  - DNAnexus pipeline ID: project-BKpvFg00VBPV975PgJ6Q03v6:workflow-F8B6zP00VBPQg1zzG2596vF9
 
-### DNAnexus Reference Data
+* RNA-seq (Paired-end) processing pipeline
+  - ENCODE pipeline ID: ENCPL002LPE
+  - DNAnexus pipeline name: ENCODE RNA-Seq (Long) Pipeline - 1 (paired-end) replicate
+  - DNAnexus pipeline ID: project-BKpvFg00VBPV975PgJ6Q03v6:workflow-F8B6zJ80VBPVFxf1KKXbbq4f
+
+* ChIP-seq processing pipeline
+  - ENCODE pipeline ID: ENCPL841HGV
+  - DNAnexus pipeline name: ENCODE histone ChIP-seq Unary Control Unreplicated (specify reference)
+  - DNAnexus pipeline ID: project-BKpvFg00VBPV975PgJ6Q03v6:workflow-F7KQY800VBPxvJ6y0ZZzKpYG
+
+### Reference Data
 
 * ENCODE Uniform Processing Pipeline - mm10
-  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BZGy9600P1JfFx5G0Zv7bzfj`: mm10_male_M4_ERCC_starIndex.tgz
-  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-Bv77qQ00Qy5JK0kVkVxJ83q3`: mm10_no_alt.chrom.sizes
-  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BX3bGBj0FkxFVqpKyVjx070v`: mm10_male_M4_ERCC_rsemIndex.tgz
+  - mm10_male_M4_ERCC_starIndex.tgz: project-BKpvFg00VBPV975PgJ6Q03v6:file-BZGy9600P1JfFx5G0Zv7bzfj
+  - mm10_no_alt.chrom.sizes: project-BKpvFg00VBPV975PgJ6Q03v6:file-Bv77qQ00Qy5JK0kVkVxJ83q3
+  - mm10_male_M4_ERCC_rsemIndex.tgz: project-BKpvFg00VBPV975PgJ6Q03v6:file-BX3bGBj0FkxFVqpKyVjx070v
+
 * ENCODE Uniform Processing Pipeline - hg19
-  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BZGykk00Q72fkFvf54vB0Zzj`: hg19_male_v19_ERCC_starIndex.tgz 
-  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BP4pGg00Qy57pYPx35BQ02f3`: male.hg19.chrom.sizes
-  - `project-BKpvFg00VBPV975PgJ6Q03v6:file-BV59gF80Bg5Y6qyGyvY37fXg`: hg19_male_v19_ERCC_rsemIndex.tgz
+  - hg19_male_v19_ERCC_starIndex.tgz: project-BKpvFg00VBPV975PgJ6Q03v6:file-BZGykk00Q72fkFvf54vB0Zzj
+  - male.hg19.chrom.sizes: project-BKpvFg00VBPV975PgJ6Q03v6:file-BP4pGg00Qy57pYPx35BQ02f3
+  - hg19_male_v19_ERCC_rsemIndex.tgz: project-BKpvFg00VBPV975PgJ6Q03v6:file-BV59gF80Bg5Y6qyGyvY37fXg
 
 ## Metadata Requirements
 

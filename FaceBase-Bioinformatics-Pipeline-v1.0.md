@@ -5,9 +5,9 @@ Provide a common bioinformatics pipeline for RNA-Seq and ChiP-Seq data that will
 ## Contributors
 
 * Hub: Rob Schuler, Alejandro Bugocov, Paul Thomas, Huaiyu Mi, Carl Kesselman, Cris Williams
-  - Responsible for FaceBase 2 Hub data model, data exchange format, data export/import tools, data curation and quality control of dataset submissions.
+  - Responsible for FaceBase Hub data model, data exchange format, data export/import tools, data curation and quality control of dataset submissions.
 * Visel Lab: Axel Visel, Matt Blow, Diane Dickel, Remo Monti, Iros Barozzi, Cailyn Spurrell
-  - Responsible for establishing the FaceBase 2 Bioinformatics pipeline using ENCODE Uniform Processing Pipelines on the DNAnexus cloud hosted service and for operation the pipeline to (re)process FaceBase 2 RNA-Seq and ChIP-Seq datasets.
+  - Responsible for implementing the pipeline using the ENCODE Uniform Processing Pipelines on the DNAnexus cloud hosted service and for operating the pipeline to (re)process FaceBase 2 RNA-Seq and ChIP-Seq datasets.
 
 ## Pipelines and Reference Data
 

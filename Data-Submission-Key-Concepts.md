@@ -5,7 +5,9 @@ FaceBase uses a self-serve process for data submission.
 
 ### Who can submit data?
 
-Currently, FaceBase accepts data from a limited set of data producers, often referred to as our "Spoke" projects. We do occasionally receive approval from our Program Officers to accept other data, typically from NIDCR funded projects.
+As of Fall 2019, FaceBase is now accepting data from the community. Please fill out the following form to let us know of your interest in contributing to the repository. The FaceBase Consortium will review your application and may contact you for more information.
+
+[Data Submission Form](https://isrd.wufoo.com/forms/z144eh560oootq1/)
 
 ### Human subjects data (restricted data)
 

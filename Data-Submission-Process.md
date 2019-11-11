@@ -1,11 +1,14 @@
 
 ### Prerequisite for submitting data
 
-1. You should have a FaceBase user account.
-2. You should be a member of a FaceBase Spoke project listed in the [project directory](https://www.facebase.org/data/recordset/#1/isa:project).
-3. Your user account should be a [member of the user group](#group-membership) associated with your FaceBase spoke project.
+1. Use the Data Submission form to let us know about your data for review. Once you are approved, then follow the rest of the steps.
+1. If you haven't already, sign up for a [FaceBase user account](https://accounts.facebase.org/SignIn#step=signup).
+2. The Hub will set up a project access account for you and send you instructions for joining.
+3. Once you've joined the group, then you will need to make sure you log in before submitting data.
 
 ## Group Membership
+
+**NOTE: The following applies to the members of the FaceBase 2 spoke projects only.**
 
 Your FaceBase user account must be associated with the "user group" for your FaceBase Spoke project. The membership link for each project is listed below:
 
@@ -39,6 +42,8 @@ Your FaceBase user account must be associated with the "user group" for your Fac
 3. Your membership request will be reviewed and approved by the Hub and/or Spoke PI.
 
 ## Data Submission Process
+
+You must be logged in.
 
 The process for submitting data will generally include the following steps (in this order):
 1. [Create a Dataset entry](./Create-a-Dataset)

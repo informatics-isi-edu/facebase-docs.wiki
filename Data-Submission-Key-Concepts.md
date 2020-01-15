@@ -65,7 +65,4 @@ For some types of Datasets, such as Genome Wide Association Studies (GWAS), it m
 
 ### Data sharing policy
 
-The policy of the NIDCR is that primary and some processed research data that are made available on the site may be downloaded only by registered users of the FaceBase site. Most users that have a legitimate research interest in obtaining our data will be granted access (i.e., if you are faculty, student, or staff in a university anywhere in the world you are likely to be granted access; if you are in a commercial company or non-profit research institute you will need to state your research interest we will review your request).
-
-Thumbnails, Tracks, and Surface Models (excluding human subjects data) are publicly available without login to the site.
-
+In the interest of open research, the policy of the NIDCR was updated in Fall 2018 so that all [data that is open access (ie, excluding human subjects data)](https://www.facebase.org/methods/policies/) on the FaceBase website may be downloaded by the public without login to the site.

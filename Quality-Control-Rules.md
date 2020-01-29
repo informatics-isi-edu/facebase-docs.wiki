@@ -1,6 +1,6 @@
 Version 1:
 
-These are an initial set of ideas on set of rules that can help in controlling the quality of a dataset and aid in deciding if a dataset meet the basic elements so that it can be released.
+The following is a list of metrics to measure the quality level of data in FaceBase. A program is run nightly that compares existing data to these metrics and flags discrepancies. [From Cris: Can data be released if they do not meet all of this following criteria?]
 
 # 1. Dataset-level Requirements
 

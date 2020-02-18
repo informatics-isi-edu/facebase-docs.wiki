@@ -44,23 +44,20 @@ At a minimum, please add tags for the following categories using the "Add Record
 - _Experiment Type_
 - _Organism_
 
-[[images/base-record.png]]
-
 We encourage you to use as many tags as apply to make your data more discoverable. Other likely tags are:
 - _Age Stage_
 - _Phenotype_
 - _Anatomy_
 - _Gene_ 
 
-[[images/choose-tags.png]]
-
 For each category, add tags using the following procedure:
 
 1. Scroll down to the category.
-2. Click the _Add_ link on the right hand side of the category heading.
+2. Click the _Add Record_ button on the right hand side of the category heading.
+    [[images/base-record.png]]
 3. A modal dialog window will open and overlay the page.
-4. Scroll through the list and/or search for terms, and note that pagination buttons
-   (previous/next) may be found at the bottom of the modal window.
+    [[images/choose-tags.png]]
+4. Scroll through the list and/or search for terms.
 5. Click the checkbox next to each term that applies to your dataset.
 6. Click _Submit_ at the upper right corner of the modal window.
 7. Confirm that your tags appear on the dataset page. If you do not see the tags

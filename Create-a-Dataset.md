@@ -1,3 +1,5 @@
+A **dataset** represents a unit of data collected and submitted to the FaceBase site. Typically, a dataset represents a whole or a logical unit of an investigation (i.e., a study within an overall investigation/project). When you submit your data, the first step is creating the **dataset record**, which acts as a container record that describes the unit of data as a whole.
+
 This page describes how to create a dataset record and add tags that will allow your data to be discovered in searches. 
 
 **Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _dev_ or _staging_ site for data entry.

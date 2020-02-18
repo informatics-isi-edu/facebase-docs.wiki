@@ -1,8 +1,8 @@
-New datasets are initially visible only to the Spoke project to which they are
+New datasets are initially visible only to the project to which they are
 attributed. This includes all of the dataset metadata and data files that are
 linked to the dataset. In order for a dataset to be "released" on the FaceBase
 site, a member of the FaceBase Hub must review the dataset and update its
-'Released' property to 'true'. Once released, the dataset will be visible to
+'Released' field to 'true'. Once released, the dataset will be visible to
 other users of the FaceBase site.
 
 ## How to get your dataset released

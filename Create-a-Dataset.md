@@ -1,4 +1,4 @@
-This page describes how to create a dataset record and add tags that will allow your data to show up in the filtering sidebar. 
+This page describes how to create a dataset record and add tags that will allow your data to be discovered in searches. 
 
 **Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _dev_ or _staging_ site for data entry.
 
@@ -14,12 +14,12 @@ Begin your data submission by creating a Dataset record.
     - If you are not logged in, you will be redirected through the login flow.
     - You can also get to the Dataset Create Form from 'www.facebase.org' ->
     'Data Browser' -> 'Datasets' -> 'All Datasets' -> '+ Create' button.
-    [[images/create-dataset-link.jpeg]]
+    [[images/create-dataset-link.png]]
 2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
 3. Also note that you should be mindful when choosing the **Project**. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
 4. Fill in the required fields:
     
-    [[images/create-dataset.jpeg]]
+    [[images/create-dataset-form.png]]
     
     - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
     - _Project_: Choose your project from the dropdown list. As mentioned before, **make sure you have chosen the correct project** or will have to delete this dataset and start again.
@@ -49,7 +49,7 @@ We encourage you to use as many tags as apply to make your data more discoverabl
 - _Anatomy_
 - _Gene_ 
 
-[[images/create-dataset-add-tags.jpeg]]
+[[images/choose-tags.png]]
 
 For each category, add tags using the following procedure:
 

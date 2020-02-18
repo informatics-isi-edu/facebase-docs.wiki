@@ -26,7 +26,7 @@ Begin your data submission by creating a Dataset record.
     - _Project_: Choose the project the Hub created for you from the dropdown list.
     - _Released?_: Make sure this says "false". 
 
-Although the following fields are not required, we highly recommend that you use them to help users understand more about your data:
+    Although the following fields are not required, we highly recommend that you use them to help users understand more about your data:
     - _Description_: Enter a description with enough detail so that prospective users of the data can determine whether it may be relevant to their research questions.
         - If you are submitting a standalone dataset (i.e., not part of a series), please provide ample description of your dataset. 
         - If your dataset is part of a series, please reference a description of the series if it is not repeated for each set. 
@@ -40,9 +40,11 @@ Although the following fields are not required, we highly recommend that you use
 Now that you have added a new Dataset record, you should be back on the display
 page for the new Dataset. Since you are logged in, you will see many categories of related records which are currently empty.
 
-At a minimum, please add tags for the following categories:
+At a minimum, please add tags for the following categories using the "Add Record" button:
 - _Experiment Type_
 - _Organism_
+
+[[images/base-record.png]]
 
 We encourage you to use as many tags as apply to make your data more discoverable. Other likely tags are:
 - _Age Stage_

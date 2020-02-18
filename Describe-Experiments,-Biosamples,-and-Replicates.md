@@ -6,12 +6,12 @@ You should complete these steps *before* [uploading files](./Upload-Files)
 even if you are planning to upload using the bulk upload (desktop or 
 command-line) client tools.
 
-All of the instructions that follow assume you are [logged in to the FaceBase site](https://github.com/informatics-isi-edu/facebase-curation/wiki#prerequisite-for-submitting-data).
+All of the instructions that follow assume you are [logged in to the FaceBase site](https://github.com/informatics-isi-edu/facebase-curation/wiki/Data-Submission-Process#prerequisites-for-submitting-data).
 
 The main steps involve:
-- [create biosamples](#create-biosamples)
-- [create experiments](#create-experiments)
-- [create replicates](#create-replicates) to associate experiments-biosamples
+1. [create biosamples](#create-biosamples)
+2. [create experiments](#create-experiments)
+3. [create replicates](#create-replicates) to associate experiments-biosamples
 
 If you are entering enhancer data or clinical/human subjects metadata, you may 
 skip to the bottom.

@@ -9,13 +9,13 @@ command-line) client tools.
 All of the instructions that follow assume you are [logged in to the FaceBase site](https://github.com/informatics-isi-edu/facebase-curation/wiki/Data-Submission-Process#prerequisites-for-submitting-data).
 
 The main steps involve the following:
-1. [Creating biosamples.](#create-biosamples)
-2. [Creating experiments.](#create-experiments)
-3. [Creating replicates](#create-replicates) to associate experiments/biosamples.
+1. [Create biosamples.](#create-biosamples)
+2. [Create experiments.](#create-experiments)
+3. [Create replicates](#create-replicates) to associate experiments/biosamples.
 
 If you are entering enhancer data or clinical/human subjects metadata, you may 
 skip to the following section:
-- [Creating other assays.](#creating-records-for-other-assay-types)
+- [Create other assays.](#creating-records-for-other-assay-types)
 
 ## What are Local Identifiers?
 

@@ -15,14 +15,14 @@ Begin your data submission by creating a Dataset record.
     - You can also get to the Dataset Create Form from 'www.facebase.org' ->
     'Data Browser' -> 'Datasets' -> 'All Datasets' -> '+ Create' button.
     [[images/create-dataset-link.png]]
-2. Note that the **Accession** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
-3. Also note that you should be mindful when choosing the **Project**. This is very important to do correctly. If you assign the new dataset to the wrong project, you will not be able to edit it.
-4. Fill in the required fields:
+2. Note that the **Record ID** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
+3. Fill in the required fields:
     
     [[images/create-dataset-form.png]]
     
     - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
-    - _Project_: Choose your project from the dropdown list. As mentioned before, **make sure you have chosen the correct project** or will have to delete this dataset and start again.
+    - _Project_: Choose the project the Hub created for you from the dropdown list.
+    - _Released?_: Make sure this says "false". 
 
 Although the following fields are not required, we highly recommend that you use them to help users understand more about your data:
     - _Description_: Enter a description with enough detail so that prospective users of the data can determine whether it may be relevant to their research questions.
@@ -32,7 +32,6 @@ Although the following fields are not required, we highly recommend that you use
     - _Study Design_: Use this field to add more details about the design of this study.
     - _Show in Genome Browser?_: If your study includes bioinformatic track files, choose "true".
 5. When you are finished Click _Submit_ (upper right hand of the form).
-6. On the confirmation page, **note your Accession number as this will be required for the following steps**.
 
 ## 2. Add tags for filtering and search
 

@@ -1,9 +1,19 @@
 You must first [create a dataset](Create-a-Dataset) and [describe the experiments, biosamples, and
 replicates](Describe-Experiments,-Biosamples,-and-Replicates) used for that dataset. Once you have completed those steps you may upload data files.
 
-The steps will generally follow:
-1. organize your files into a specific directory hierarchy
-2. use one of our desktop or command-line upload tools.
+In general, the steps to follow are:
+1. Organize your files into a specific directory hierarchy.
+2. Use one of our desktop or command-line upload tools.
+
+## About uploading from the browser page
+
+We do support the ability to upload data from the browser. This is sufficient when it's not a large number of files and they're not that large (less than 1 GB each). In general, we recommend using the desktop or command-line upload tools. But if you prefer, here is how to upload data from the browser:
+
+1. Go to the Replicate record (to find Replicate records, go to the Dataset, select the Experiment and then you'll see a listing of Replicates for that Experiment). You will see sections for various data types such as: sequencing, processed, track, imaging, and/or mesh data files.
+2. For the data type section related to your data, click the _Add Record_ button. A new browser tab opens with the data entry form.
+3. In the "Url" field, click the _Select file_ button to select the data file.
+4. In the "File Type" field, click the field to open the "Select File Type" modal window. Find the appropriate extension under the "Name" column and select it.
+5. When you are finished, click _Submit_ to upload the file.
 
 ## Human subjects data
 

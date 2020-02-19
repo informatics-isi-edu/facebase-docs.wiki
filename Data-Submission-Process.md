@@ -14,16 +14,18 @@ The process for submitting data will generally include the following steps (in t
 1. [Create a Dataset entry](./Create-a-Dataset)
 2. [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)
 3. [Upload data files](./Upload-Files)
-4. Review your completed datasets with your PI or Co-PIs
+4. Review your completed datasets with your PI or Co-PIs. Your data is only viewable by your project until the Hub releases it.
 5. Notify the Hub at help@facebase.org to _release_ your datasets to the public.
+6. The Hub reviews and may have questions or suggestions about your entries to help make them more discoverable.
+7. The Hub releases the datasets once they have gone through final Quality Control review and at this point, the dataset is viewable by the public.
 
 **IMPORTANT** Your datasets _are not released_ until the Hub reviews them and updates their release status. Until the Hub has released your datasets, they are **not visible and usable by the public**.
 
 So once you have joined the right group and are logged in to the FaceBase Data Browser, you are ready to get started with [Creating a Dataset](./Create-a-Dataset).
 
-## Group Membership (FaceBase 2 spokes only)
+## Group Membership (For FaceBase 2 spoke projects only)
 
-**NOTE: The following applies to the members of the FaceBase 2 spoke projects only.**
+**NOTE: The following only applies to the members of the FaceBase 2 spoke projects.**
 
 Your FaceBase user account must be associated with the "user group" for your FaceBase Spoke project. The membership link for each project is listed below:
 

@@ -2,9 +2,9 @@
 If you have [created a Dataset](./Create-a-Dataset) then you are ready to
 describe the experiments and biosamples for your dataset.
 
-**Experiments** (also known as **assays**) represents an experiment at a fine-grained unit of detail. It is intended to broadly cover multiple "bioinformatics" (i.e., sequencing or array) and imaging (i.e., various forms of microscopy) assay types. An experiment will generally be conducted on multiple biological replicates. An experiment may reference another experiment as its "control."
+**Experiments** (also known as **assays**) represent an experiment at a fine-grained unit of detail. It is intended to broadly cover multiple "bioinformatics" (i.e., sequencing or array) and imaging (i.e., various forms of microscopy) assay types. An experiment will generally be conducted on multiple biological replicates. An experiment may reference another experiment as its "control."
 
-**Replicate** records in the database represent the association between an Experiment and a Biosample. To keep things simple for data entry and display, the 'replicate' has simple numeric columns to record the "biological replicate number" and "technical replicate number."
+**Replicate** records in the database represent the association between an Experiment and a Biosample. To keep things simple for data entry and display, the Replicate has simple numeric columns to record the "Biological Replicate Number" and "Technical Replicate Number."
 
 **Note:** You should complete the following steps *before* [uploading files](./Upload-Files), even if you are planning to upload using the bulk upload (desktop or command-line) client tools.
 
@@ -97,13 +97,14 @@ only 1-2) number of fields.
 
 [[images/link-experiment-to-protocol.png]]
 
-    From here you can:
-    - Search for a protocol that is already in the system and select it.
-    - Click the _Create New_ button to add a protocol to the system and then select it. This will open a new browser tab. Your choices for adding a new protocol are:
-          - Fill in the fields with the protocol information for online display.
-          - Enter a link to an existing online source in the "Protocol Uri" field.
-          - Upload a file (PDF, Word doc, etc) by clicking "Select File" at the "File Url" field.
-          - When you are done, click the _Submit_ button and you will see the information you entered. You can then close this browser tab and go back to the "Select Protocol" modal window to select the Protocol record you just entered.
+From here you can:
+
+- Search for a protocol that is already in the system and select it.
+- Click the _Create New_ button to add a protocol to the system and then select it. This will open a new browser tab. Your choices for adding a new protocol are:
+    - Fill in the fields with the protocol information for online display.
+    - Enter a link to an existing online source in the "Protocol Uri" field.
+    - Upload a file (PDF, Word doc, etc) by clicking "Select File" at the "File Url" field.
+    - When you are done, click the _Submit_ button and you will see the information you entered. You can then close this browser tab and go back to the "Select Protocol" modal window to select the Protocol record you just entered.
 
     [[images/create-protocol.png]]
 
@@ -148,9 +149,9 @@ When you have created your replicate records, you are now ready to
 To enter _clinical_ assays and _enhancer_ records, you can add them
 from the Dataset record.
 
-Scroll down to the respective section and click the _Add_
-link from the right-hand side. Fill in the details as completely as possible and
-click _Submit_.
+1. Go to the Dataset record.
+2. Scroll down to the "Enhancer Reporter Assay" or "Clinical Assay" section and click the _Add record_ button. A new browser tab opens with the data entry 
+3. Fill in the details as completely as possible and click _Submit_. 
 
 ## Review your entries
 

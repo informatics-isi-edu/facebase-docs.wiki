@@ -9,10 +9,10 @@ As of Fall 2019, FaceBase is now accepting data from the community. Please fill 
 
 [Data Submission Form](https://isrd.wufoo.com/forms/z144eh560oootq1/)
 
-### Human subjects data (restricted data)
+### Human subjects data (controlled access data)
 
-Please see the [data access policy](https://www.facebase.org/methods/policies/) on the FaceBase site, regarding what data are classified as 'restricted' (human subjects) data. **Do not** upload any 'restricted' data to the FaceBase site. Instead,
-if you have restricted data that is of interested to FaceBase, please [contact us](mailto:help@facebase.org) for special instructions for submitting human subjects data.
+Please see the [data access policy](https://www.facebase.org/methods/policies/) on the FaceBase site, regarding what data are classified as 'controlled access' (human subjects) data. **Do not** upload any 'controlled access' data to the FaceBase site. Instead,
+if you have controlled access data that is of interested to FaceBase, please [contact us](mailto:help@facebase.org) for special instructions for submitting human subjects data.
 
 For sequencing experiments involving human subjects data (even if your IRB classifies it as open data), you must only submit your raw sequencing data (i.e., fastq files) through the human subjects data submission protocol. However, you may submit your track data files that contain _only_ frequencies or genomic positions through the online tools for display in our genome browser.
 

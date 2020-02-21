@@ -10,6 +10,8 @@
 
 You must be logged in.
 
+We also recommend going over the [Key Concepts](Data-Submission-Key-Concepts).
+
 The process for submitting data will generally include the following steps (in this order):
 1. [Create a Dataset entry](./Create-a-Dataset)
 2. [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)

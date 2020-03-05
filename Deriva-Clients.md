@@ -4,22 +4,22 @@ The DERIVA client tools are used for authenticating to the FaceBase server,
 bulk uploading of data, and bulk downloading of data. We provide both graphical
 desktop clients and command-line interface clients.
 
-- DERIVA desktop clients (Windows or macOS)
+- DERIVA Client Tools (Windows or macOS)
     - DERIVA-Auth: a desktop client for establishing an authentication token.
     - DERIVA-Upload: a desktop client for uploading data files.
-- DERIVA Python command-line clients (Python 2.7+ or 3.x)
+- DERIVA Python command-line clients (Python 3.x)
     - deriva-upload-cli: a command-line utility for uploading data files.
     - deriva-download-cli: a command-line utility for downloading data files.
 
 #### Which client to install and use?
 
 - If you are submitting data to FaceBase, and your files are accessible to your desktop computer:
-    - Install DERIVA-Upload on your desktop computer
+    - Install DERIVA Client Tools on your desktop computer
 - If you are submitting data to FaceBase, and your files are on a server/cluster/remote computer:
-    - Install DERIVA-Auth on your desktop computer
+    - Install DERIVA Client Tools on your desktop computer
     - _And_ install DERIVA Python (deriva-py) on the server/cluster/remote computer
 
-## Installing DERIVA-Auth and/or DERIVA-Upload (Desktop clients)
+## Installing DERIVA Client Tools (Desktop clients)
 
 The DERIVA-Upload and DERIVA-Auth clients are packaged as apps for Mac and Windows computers.
 
@@ -28,47 +28,29 @@ The DERIVA-Upload and DERIVA-Auth clients are packaged as apps for Mac and Windo
 - Windows
 
 #### Installation steps
-1. Go to the [Deriva Authentication Agent and Upload Utility (0.4.4)](https://github.com/informatics-isi-edu/deriva-qt/releases/tag/0.4.4) release page.
-2. Download the `DERIVA-Upload-0.4.4-{osx|win}.zip` and/or
-    `DERIVA-Auth-0.4.4-{osx|win}.zip` file for your platform (Windows or macOS).
-3. Unzip the zip file.
-4. Copy the application to your file system:
-    - On Windows, drag the ".exe" file to some location (e.g., your desktop or documents folder)
-    - On Mac, drag the app file to some location (e.g., applications folder under your home directory)
-
-Mac users: macOS generally prevents applications from opening that were not
-downloaded from the Apple App Store or from 'signed developers'. To open the
-application, find it in the Mac Finder, _right-click_ on it, and click 'open'. If prompted,
-confirm that you want to open the application.
+1. Go to the [Deriva Client Tools Releases](https://github.com/informatics-isi-edu/deriva-client-bundle/releases) page.
+2. Download the appropriate file for your Operating System.
+3. Run the installer.
 
 ## Installing DERIVA Python (CLI utilities)
 
-The `deriva-upload-cli` and `deriva-download-cli` are installed from their Python `deriva-py`software source package.
+The `deriva-upload-cli` and `deriva-download-cli` and the `deriva` APIs are installed from their Python software package.
 
 #### System Requirements
-- [Python 2.7+ or 3.x](https://www.python.org/downloads/), which is usually installed by default on macOS or Linux based systems;
+- [Python 3.x](https://www.python.org/downloads/), which is usually installed by default on macOS or Linux based systems;
 - [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended but not required).
 
 #### Installation steps
-1. Go to the [DERIVA Python (facebase-20181205.1)](https://github.com/informatics-isi-edu/deriva-py/releases/tag/facebase-20181205.1)
-    release page.
-2. Download the 'Source code' package of your choice (.zip or .tar.gz)
-3. Unzip it, for example
-    ```
-    $ tar zxf facebase-20181205.1.tar.gz
-    ```
-4. If you are using a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html),
+1. If you are using a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html),
     activate it now. Here we assume you have created a virtual environment named
     `deriva-env`. You can install deriva without using a virtual environment.
     ```
     $ source deriva-env/bin/activate
     ```
-3. Install `deriva-py` using the Python `pip` utility.
+3. Install `deriva` using the Python `pip` utility.
     ```
-    (deriva-env) $ cd deriva-py-0.4.4
-    (deriva-env) $ pip install .
+    (deriva-env) $ pip install deriva
     ```
-    - if you do not have `pip`, you could run `python setup.py install` instead.
 
 ## Authentication Tokens
 

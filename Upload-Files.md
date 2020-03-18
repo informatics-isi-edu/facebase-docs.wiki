@@ -141,5 +141,4 @@ the dataset page, follow the instructions to [define surface models](./Define-Su
 ### Display of Genome Browser tracks
 
 If you uploaded genome browser track data and you want to display your tracks on the
-dataset page, go to your dataset, edit it, set the "Genome Browser" field to "true," and
-submit the form.
+dataset page, go to your dataset. Find the "Genome Browser" subsection, click "Add record". In the form, select the Mapping Assembly (required). We highly recommend entering a chromosome name (`chr1`, etc.) and a start and end position -- the browser will then display by default at that loci. The user will be able to change the browser position from the default position as they desire.

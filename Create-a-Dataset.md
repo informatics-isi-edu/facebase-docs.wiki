@@ -24,7 +24,7 @@ Begin your data submission by creating a Dataset record.
     
     - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
     - _Project_: Choose the project the Hub created for you from the dropdown list.
-    - _Released?_: Make sure this says "false". 
+    - _Released?_: Only the FaceBase data curators can change this value. Default "false". 
 
     Although the following fields are not required, we highly recommend that you use them to help users understand more about your data:
     - _Description_: Enter a description with enough detail so that prospective users of the data can determine whether it may be relevant to their research questions.

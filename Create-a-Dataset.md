@@ -4,11 +4,7 @@ This page describes how to create a dataset record and add tags that will allow 
 
 **Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _dev_ or _staging_ site for data entry.
 
-## 0. Make sure you are in the right authentication (Globus) group
-
-If you haven't already, read and comply with the [prerequisites for submitting data](Data-Submission-Process#prerequisite-for-submitting-data) and make sure you have joined the group set up by the Hub.
-
-## 1. Create the dataset record
+## 1. Create the Dataset record
 
 Begin your data submission by creating a Dataset record.
 
@@ -16,11 +12,11 @@ Begin your data submission by creating a Dataset record.
     - If you are not logged in, you will be redirected through the login flow.
     - You can also get to the Dataset Create Form from 'www.facebase.org' ->
     'Data Browser' -> 'Datasets' -> 'All Datasets' -> '+ Create' button.
-    [[images/create-dataset-link.png]]
+    ![Create Dataset Link](images/create-dataset-link.png)
 2. Note that the **Record ID** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
 3. Fill in the required fields:
     
-    [[images/create-dataset-form.png]]
+    ![Dataset Form](images/create-dataset-form.png)
     
     - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
     - _Project_: Choose the project the Hub created for you from the dropdown list.
@@ -53,9 +49,9 @@ For each category, add tags using the following procedure:
 
 1. Scroll down to the category.
 2. Click the _Add Record_ button on the right hand side of the category heading.
-    [[images/base-record.png]]
+    ![Add Record](images/base-record.png)
 3. A modal dialog window will open and overlay the page.
-    [[images/choose-tags.png]]
+    ![Chose Tags](images/choose-tags.png)
 4. Scroll through the list and/or search for terms.
 5. Click the checkbox next to each term that applies to your dataset.
 6. Click _Submit_ at the upper right corner of the modal window.

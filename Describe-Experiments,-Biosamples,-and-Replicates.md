@@ -11,8 +11,8 @@ describe the experiments and biosamples for your dataset.
 All of the instructions that follow assume you are [logged in to the FaceBase site](https://github.com/informatics-isi-edu/facebase-curation/wiki/Data-Submission-Process#prerequisites-for-submitting-data).
 
 The main steps are:
-1. [Create biosamples.](#1-create-biosamples)
-2. [Create experiments.](#2-create-experiments)
+1. [Create biosamples](#1-create-biosamples) to describe the biological samples for the study.
+2. [Create experiments](#2-create-experiments) to describe the experimental details of the study.
 3. [Create replicates](#3-create-replicates-and-associate-with-biosamples) to associate experiments with biosamples.
 
 If you are entering enhancer data or clinical/human subjects metadata, you may skip directly to the following section:
@@ -20,17 +20,7 @@ If you are entering enhancer data or clinical/human subjects metadata, you may s
 
 ## What are Local Identifiers?
 
-You will notice that the biosample and the experiment forms have fields for entering a *Local Identifier*. We allow this for two reasons:
-
-1. Local identifiers provides a way to reference your own laboratory's local identification schema for your experiments and biosamples (mouse, zebrafish, etc.). This can be useful for correlating FaceBase data entries with your own records.
-For example, if a user from the community has a question about your data, you
-may be able to use these local identifiers as a means of looking up items from
-your own records.
-
-2. When [uploading files](./Upload-Files), you may use these local identifiers
-in the directory hierarchy when organizing your files for upload to the site.
-The upload tools will look up your experiment and biosample records and
-automatically link your data into the corresponding replicate records based on the local identifiers.
+You will notice that the biosample and the experiment forms have fields for entering a *Local Identifier*. Local identifiers provides a way to reference your own laboratory's local identification schema for your experiments and biosamples (mouse, zebrafish, etc.). This can be useful for correlating FaceBase data entries with your own records. For example, if a user of your data has a question, you may be able to use these local identifiers as a means of looking up items from your own records. This is an *optional* field.
 
 ## 1. Create biosamples
 
@@ -45,8 +35,9 @@ physical samples you used in your experiments only.*
       link near the top right of the page.
 3. To the right of the _Biosample_ heading, click the _Add Record_ button. This will open a new browser tab with the data entry form.
 
-[[images/add-biosample.png]]
-[[images/biosample-form.png]]
+  ![Add Biosample](images/add-biosample.png)
+  
+  ![Biosample Form](images/biosample-form.png)
 
 4. Fill in the form as completely as possible for the fields relevant to your data.
 5. When you are done, click the _Submit_ button in the upper right corner.
@@ -64,7 +55,7 @@ You can also enter the number of copies in the number field before clicking _Clo
 
 Note that when you click Clone, the new data entry form will include any values from the right-most existing form. You can use this to streamline data entry by filling in some fields that are shared by multiple entries, pressing the _Clone_ button multiple times, then filling in the unique field values for each record on the page.
 
-[[images/biosample-multi-edit.png]]
+![Multiple Record Edit](images/biosample-multi-edit.png)
 
 No matter how many entries you add, the form will not be saved to the system until you click the _Submit_
 button. Note that the entire form with all records will succeed or fail to be
@@ -85,17 +76,17 @@ only 1-2) number of fields.
       link near the top right of the page.
 3. To the right of the heading, click the _Add Record_ button. This will open a new browser tab with the data entry form.
 
-[[images/add-experiment.png]]
-[[images/experiment-form-seq.png]]
+![Add Experiment](images/add-experiment.png)
+
+![Experiment Form - Sequencing](images/experiment-form-seq.png)
 
 4. Fill in the form as completely as possible for the fields relevant to your data.
     The example above shows a hypothetical RNA-seq experiment. Note that many fields
-    are left blank because they are not relevant to this experiment type. Imaging
-    experiments may only need to fill in the experiment type (and optional local identifier).
+    are left blank because they are not relevant to this experiment type.
 
 5. To link your Experiment to a protocol, click the Protocol field to display the "Select Protocol" modal window.
 
-[[images/link-experiment-to-protocol.png]]
+![Link Experiment to Protocol](images/link-experiment-to-protocol.png)
 
 From here you can:
 
@@ -106,7 +97,7 @@ From here you can:
     - Upload a file (PDF, Word doc, etc) by clicking "Select File" at the "File Url" field.
     - When you are done, click the _Submit_ button and you will see the information you entered. You can then close this browser tab and go back to the "Select Protocol" modal window to select the Protocol record you just entered.
 
-    [[images/create-protocol.png]]
+    ![Create Protocol](images/create-protocol.png)
 
 6. When you are finished entering the Experiment information, click on the _Submit_ button and you will see the newly entered Experiment information.
 
@@ -120,8 +111,9 @@ For each Experiment record, you must now use Replicate records to associate it w
       link near the top right of the page.
 3. To the right of the Replicate heading, click the _Add Record_ button. This will open a new browser tab with the data entry form.
 
-[[images/add-replicate.png]]
-[[images/create-replicate.png]]
+![Add Replicate](images/add-replicate.png)
+
+![Create Replicate](images/create-replicate.png)
 
 4. In the _Biosample_ field, click the dropdown list to open the "Select Biosample for new Replicate" modal window and choose from Biosamples that were already created under the same Dataset. You can also add a new Biosample here by clicking the _Create New_ button.
 5. The "Bioreplicate Number" and "Technical Replicate Number" fields default to "1".

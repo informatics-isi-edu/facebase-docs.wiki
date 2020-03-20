@@ -16,7 +16,7 @@ The main steps are:
 3. [Create replicates](#3-create-replicates-and-associate-with-biosamples) to associate experiments with biosamples.
 
 If you are entering enhancer data or clinical/human subjects metadata, you may skip directly to the following section:
-- [Create other assays.](#creating-records-for-other-assay-types)
+- [Create other assays](#5-creating-records-for-other-assay-types)
 
 ## What are Local Identifiers?
 

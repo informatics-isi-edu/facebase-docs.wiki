@@ -5,7 +5,9 @@ In general, the steps to follow are:
 1. Organize your files into a specific directory hierarchy.
 2. Use one of our desktop or command-line upload tools.
 
-## About uploading from the browser page
+**IMPORTANT**: Do NOT upload _Human Subjects_ data using the procedures described below. Human subjects data are uploaded to FaceBase using a different procedure. Please contact [FaceBase Help](mailto:help@facebase.org) for more information.
+
+## Uploading from the Data Browser
 
 We do support the ability to upload data from the browser. This is sufficient when it's not a large number of files and they're not that large (less than 1 GB each). In general, we recommend using the desktop or command-line upload tools. But if you prefer, here is how to upload data from the browser:
 
@@ -15,29 +17,12 @@ We do support the ability to upload data from the browser. This is sufficient wh
 4. In the "File Type" field, click the field to open the "Select File Type" modal window. Find the appropriate extension under the "Name" column and select it.
 5. When you are finished, click _Submit_ to upload the file.
 
-## Human subjects data
-
-**IMPORTANT: DO NOT UPLOAD _HUMAN SUBJECTS_ DATA**
-
-Human subjects data are uploaded to FaceBase using a different procedure. Please
-contact [FaceBase Help](mailto:help@facebase.org) for more information.
-
-## Before you begin
-
-Please contact [FaceBase Help](mailto:help@facebase.org) to let us know
-approximately how much data (GBs) you will be uploading to the site. In general,
-we try to ensure that we have enough storage allocated for new datasets, but
-dataset submissions tend to come in "bursts" so informing us is the best way to
-help us keep sufficient storage available for new data.
-
 ## Organize your files
 
-The upload application will scan a directory of your choice and identify the
-files for upload. It will process them according to rules based on the
-subdirectories it finds them in. Please organize your files as follows:
+The upload application will scan a directory of your choice and identify the files for upload. It will process them according to rules based on the subdirectories it finds them in. Please organize your files as follows:
 
 ```
-<dataset>/<experiment>/<biosample>/<#>/
+<dataset>/<replicate>/
     seq/
         raw sequencing files (.fastq.gz)
     proc/<mapping-assembly>/
@@ -54,10 +39,8 @@ subdirectories it finds them in. Please organize your files as follows:
 ```
 
 Where:
-- `<dataset>` is the Dataset accession number, e.g., `FB00000123`
-- `<experiment>` is the _local identifier_ for the experiment, e.g., `RS1234`
-- `<biosample>` is the _local identifier_ for the biosample, e.g., `RS1234_1`
-- `<#>` is the _technical_ replicate number, e.g., `1`
+- `<dataset>` is the Dataset's Record ID (RID), e.g., `1-BBC4`
+- `<replicate>` is the Replicates's Record ID (RID), e.g., `1-BBCA`
 - `<mapping-assembly>` is the reference genome mapping assembly, i.e., `mm9`,
     `mm10`, `hg18`, `hg19`
 - `<derived-from>` is a directory using the _exact_ same name as a filename
@@ -66,20 +49,20 @@ Where:
 
 **NOTE** it is generally advised to avoid _special characters_ in your filenames like
 `;`, `#`, spaces `' '`, `$`, etc. These have to be converted into what is known as
-`%`-encodings per the Web standards. In general, we believe we are able to support
+"percent-encodings" per the Web standards. In general, we believe we are able to support
 special characters, but this can be a source of confusion and errors at times. For
 more information, see this [Wikipedia article on Percent-encoding](https://en.wikipedia.org/wiki/Percent-encoding).
 
 Here is an example of the directory layout.
 
-[[images/upload-files-organize.jpeg]]
+![File Organization](images/upload-files-organize.png)
 
 ## Install the DERIVA clients
 See the [Deriva Clients](./Deriva-Clients) document for installation instructions.
 
 ## Upload your files with a desktop application
 
-[[images/upload-files-interactive.jpeg]]
+![Upload Files Interactive](images/upload-files-interactive.png)
 
 1. Open the DERIVA-Upload application
 2. First time use: you will be asked to "Add server configuration now?"
@@ -100,8 +83,7 @@ See the [Deriva Clients](./Deriva-Clients) document for installation instruction
 6. Click Upload (upper left hand side)
 7. Confirm that the status of all of your files are now in the "Completed" state.
 
-If there are any errors, they should be reported in the status panel beneath the
-file listing panel.
+If there are any errors, they should be reported in the status panel beneath the file listing panel.
 
 ## Upload your files with a command-line interface
 
@@ -113,10 +95,9 @@ file listing panel.
     ```
 4. From the command-line of your host, you will run a command like this:
     ```
-    (deriva-env) $ deriva-upload-cli --token <your-auth-token> www.facebase.org path/to/<dataset-accession-number>
+    (deriva-env) $ deriva-upload-cli --token <your-auth-token> www.facebase.org path/to/<dataset-RID>
     ```
-5. Errors will be reported to the standard output or error. Please include them
-    in any email to the Hub.
+5. Errors will be reported to the standard output or error. Please include them in any email to the Hub.
 
 ## Review the uploaded files
 

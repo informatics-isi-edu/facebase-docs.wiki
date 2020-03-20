@@ -136,7 +136,7 @@ When you have created your replicate records, you are now ready to
     4. In the "File Type" field, click the field to open the "Select File Type" modal window. Find the appropriate extension under the "Name" column and select it.
     5. When you are finished, click _Submit_ to upload the file.
 
-## 5. Creating records for other assay types (clinical, enhancer)
+## 5. Creating records for other assay types
 
 To enter _clinical_ assays and _enhancer_ records, you can add them
 from the Dataset record.

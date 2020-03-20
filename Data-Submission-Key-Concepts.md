@@ -14,15 +14,17 @@ As of Fall 2019, FaceBase is now accepting data from the community. Please fill 
 Please see the [data access policy](https://www.facebase.org/methods/policies/) on the FaceBase site, regarding what data are classified as 'controlled access' (human subjects) data. **Do not** upload any 'controlled access' data to the FaceBase site. Instead,
 if you have controlled access data that is of interested to FaceBase, please [contact us](mailto:help@facebase.org) for special instructions for submitting human subjects data.
 
-For sequencing experiments involving human subjects data (even if your IRB classifies it as open data), you must only submit your raw sequencing data (i.e., fastq files) through the human subjects data submission protocol. However, you may submit your track data files that contain _only_ frequencies or genomic positions through the online tools for display in our genome browser.
+For sequencing experiments involving human subjects data (even if your IRB classifies it as open data), you must only submit your raw sequencing data (i.e., fastq files) through the human subjects data submission protocol. However, we encourage you to submit your track data files that contain _only_ frequencies or genomic positions through the online tools for display in our genome browser.
 
-If you have already deposited your data at dbGaP, or another similar repository, you should include the dbGaP accession numbers for the relevant data in the Description field of your Dataset entries on FaceBase.
+If you have already deposited your data at dbGaP, or another similar repository, you should include the dbGaP accession numbers for the relevant data in the "Related Datasets" field of your Dataset entries on FaceBase.
 
 ### Supported experiment types
 
 FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name))
 
 ### Data model
+
+![Diagram of key concepts in FaceBase](images/erd.png)
 
 If you are submitting data to FaceBase, we recommend that you begin by reviewing our data model. Key concepts and relationships:
 
@@ -48,7 +50,7 @@ update this documentation when the revised vocabulary is released on the site.
 
 Most data files in FaceBase should be associated with a Replicate entity. If you are submitting sequencing, array, or imaging data, it must be recorded in the following classes of entities and associated with a replicate entity.
 - Sequencing Data: "raw" sequencing data (fastq files). These must be gzipped and use the '.fastq.gz' file extension. If you use the common naming scheme to indicate the sequence read number, 'example_1.fastq.gz' or 'example_R2.fastq.gz', the system will automatically extract the read number from the file name.
-- Processed Data: data that are derived from sequencing data through a particular pipeline. Usually fastqc reports (.fastqc.tgz or .fastqc.zip), count files (.count), measures in tab-separated format (.tsv), and of course alignment mapping files (.bam) and indexes (.bam.bai).
+- Processed Data: data that are derived from sequencing data through a particular pipeline. Usually fastqc reports (.fastqc.tgz or .fastqc.zip), count files (.count, .tpm, .fpkm), measures in tab-separated format (.tsv), and of course alignment mapping files (.bam) and indexes (.bam.bai).
 - Track Data: data that are derived from sequencing or processed data and used in genome browsers, such as BED (.bed), bigBed (.bb), and bigWig (.bw) files.
 - Array Data: "raw" microarray data (CEL files). These must be gzipped and use the '.CEL.gz' file extension.
 - Imaging Data: high-resolution 3D or 2D imaging data, such as micro-CT accepted in NIfTI format gzipped (.nii.gz), confocal or other microscopy sources in TIFF or OME-TIFF (.tiff or .ome.tiff), and other sources in JPEG (.jpg or .jpeg).

@@ -30,7 +30,7 @@ The upload application will scan a directory of your choice and identify the fil
         track data (.bed, .bb, .bw)
     img/
         high-resolution imaging data (.nii.gz, .ome.tif[f], .aim, .tif[f], .jp[e]g)
-    mesh/<derived-from>/
+    mesh/
         3D model mesh objects (.obj.gz)
     thumb/<derived-from>/
         low-resolution "thumbnail" images (.jp[e]g, .png)

@@ -1,6 +1,6 @@
 Version 1:
 
-The following is a list of metrics to measure the quality level of data in FaceBase. A program is run nightly that compares existing data to these metrics and flags discrepancies. [From Cris: Can data be released if they do not meet all of this following criteria?]
+The following is a list of metrics to measure the quality level of data in FaceBase. A program is run nightly that compares existing data to these metrics and flags discrepancies.
 
 # 1. Dataset-level Requirements
 

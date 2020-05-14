@@ -12,9 +12,10 @@ For issues or questions, please contact [FaceBase Help](mailto:help@facebase.org
 
 * [Key Concepts](./Data-Submission-Key-Concepts) - READ THIS FIRST before you start submitting your data.
 * [Data Submission Process](./Data-Submission-Process)
-* [Create a Dataset entry](./Create-a-Dataset)
+* [Create a Dataset Entry](./Create-a-Dataset)
 * [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)
-* [Upload data files](./Upload-Files)
+* [Upload Data Files](./Upload-Files)
+* [Quality Control Rules](./Quality-Control-Rules)
 
 ## More Data Howtos
 

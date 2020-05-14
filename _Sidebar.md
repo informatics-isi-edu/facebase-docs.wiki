@@ -1,13 +1,14 @@
 [Back to Home](https://github.com/informatics-isi-edu/facebase-curation/wiki)
 
-![Combined logo for RBK and GUDMAP](images/logo.png)
+![FaceBase logo](images/logo.png)
 
 # Submitting and Curating Data
 * [Key Concepts](./Data-Submission-Key-Concepts)
 * [Data Submission Process](./Data-Submission-Process)
-* [Create a Dataset entry](./Create-a-Dataset)
+* [Create a Dataset Entry](./Create-a-Dataset)
 * [Describe Experiments, Biosamples, and Replicates](./Describe-Experiments,-Biosamples,-and-Replicates)
-* [Upload data files](./Upload-Files)
+* [Upload Data Files](./Upload-Files)
+* [Quality Control Rules](./Quality-Control-Rules)
 
 ## More Data Howtos
 

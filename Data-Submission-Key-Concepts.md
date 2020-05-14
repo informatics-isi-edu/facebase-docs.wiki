@@ -5,9 +5,7 @@ FaceBase uses a self-serve process for data submission.
 
 ### Who can submit data?
 
-As of Fall 2019, FaceBase is now accepting data from the community. Please fill out the following form to let us know of your interest in contributing to the repository. The FaceBase Consortium will review your application and may contact you for more information.
-
-[Data Submission Form](https://isrd.wufoo.com/forms/z144eh560oootq1/)
+As of Fall 2019, FaceBase is accepting data from the community. If you have not already, please review the following information on [How to Submit Data to FaceBase](https://www.facebase.org/submit/submitting-data/).
 
 ### Human subjects data (controlled access data)
 

@@ -88,14 +88,13 @@ If there are any errors, they should be reported in the status panel beneath the
 ## Upload your files with a command-line interface
 
 1. Establish an authentication token. See [Authentication Tokens](./Deriva-Clients#Authentication-Tokens).
-2. (Optionally) activate your Python virtual environment (e.g., `deriva-env`).
-3. Get familiar with the `deriva-upload-cli` options:
+2. Get familiar with the `deriva-upload-cli` options:
     ```
-    (deriva-env) $ deriva-upload-cli --help
+    $ deriva-upload-cli --help
     ```
-4. From the command-line of your host, you will run a command like this:
+3. From the command-line of your host, you will run a command like this:
     ```
-    (deriva-env) $ deriva-upload-cli --token <your-auth-token> www.facebase.org path/to/<dataset-RID>
+    $ deriva-upload-cli --token <your-auth-token> www.facebase.org path/to/<dataset-RID>
     ```
 5. Errors will be reported to the standard output or error. Please include them in any email to the Hub.
 

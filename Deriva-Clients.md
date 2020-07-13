@@ -4,61 +4,45 @@ The DERIVA client tools are used for authenticating to the FaceBase server,
 bulk uploading of data, and bulk downloading of data. We provide both graphical
 desktop clients and command-line interface clients.
 
-- DERIVA Client Tools (Windows or macOS)
+- DERIVA Client Tools
     - DERIVA-Auth: a desktop client for establishing an authentication token.
     - DERIVA-Upload: a desktop client for uploading data files.
 - DERIVA Python command-line clients (Python 3.x)
     - deriva-upload-cli: a command-line utility for uploading data files.
     - deriva-download-cli: a command-line utility for downloading data files.
 
-#### Which client to install and use?
 
-- If you are submitting data to FaceBase, and your files are accessible to your desktop computer:
-    - Install DERIVA Client Tools on your desktop computer
-- If you are submitting data to FaceBase, and your files are on a server/cluster/remote computer:
-    - Install DERIVA Client Tools on your desktop computer
-    - _And_ install DERIVA Python (deriva-py) on the server/cluster/remote computer
+## Installing DERIVA Client Tools
 
-## Installing DERIVA Client Tools (Desktop clients)
-
-The DERIVA-Upload and DERIVA-Auth clients are packaged as apps for Mac and Windows computers.
+The DERIVA-Upload, DERIVA-Auth, and Command-Line clients are bundled for installation on Mac, Windows, and Linux.
 
 #### System Requirements
-- macOS, or
-- Windows
+- macOS,
+- Windows, or
+- Linux (recent distros of Ubunto and Fedora preferred with Python 3+)
 
-#### Installation steps
+#### Installation steps for Windows and MacOS
 1. Go to the [Deriva Client Tools Releases](https://github.com/informatics-isi-edu/deriva-client-bundle/releases) page.
 2. Download the appropriate file for your Operating System.
 3. Run the installer.
 
-## Installing DERIVA Python (CLI utilities)
+#### Installation steps for Linux
+1. Open a terminal
+2. Use the Python PIP command: `pip3 install --user deriva-client`
 
-The `deriva-upload-cli` and `deriva-download-cli` and the `deriva` APIs are installed from their Python software package.
-
-#### System Requirements
-- [Python 3.x](https://www.python.org/downloads/), which is usually installed by default on macOS or Linux based systems;
-- [Python virtual environment](https://docs.python.org/3/tutorial/venv.html) (recommended but not required).
-
-#### Installation steps
-1. If you are using a [Python virtual environment](https://docs.python.org/3/tutorial/venv.html),
-    activate it now. Here we assume you have created a virtual environment named
-    `deriva-env`. You can install deriva without using a virtual environment.
-    ```
-    $ source deriva-env/bin/activate
-    ```
-3. Install `deriva` using the Python `pip` utility.
-    ```
-    (deriva-env) $ pip install deriva
-    ```
+**Note**:
+ - on Windows and MacOS, the installation will create launchers and icons for the desktop applications;
+ - on Linux, the desktop applications can be invoked from a new terminal window with the commands `deriva-auth` and `deriva-upload`.
 
 ## Authentication Tokens
 
-The `deriva-upload-cli` and `deriva-download-cli` utilities _require_ an
-authentication token, so you _must_ be able to install and run the desktop
-DERIVA-Auth utility on a Windows or macOS desktop even if you plan to
-upload/download data files using the CLI from another server. The CLI can be
-run remotely from the DERIVA-Auth.
+The command-line clients (cli) can be run from the local host or a remote
+server, such as a compute cluster used to process data. When running on a
+remove server, the `deriva-upload-cli` and `deriva-download-cli` utilities 
+_require_ an authentication token, so you _must_ be able to install and run 
+the desktop DERIVA-Auth utility on a Windows, macOS, or Linux desktop even 
+if you plan to upload/download data files using the CLI from another server.
+The CLI can be run remotely from the DERIVA-Auth.
 
 Most likely if you are transferring large files to/from a cluster, you will run
 DERIVA-Auth on your local desktop to establish and maintain the authentication

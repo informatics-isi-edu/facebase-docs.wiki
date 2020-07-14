@@ -60,20 +60,32 @@ Here is an example of the directory layout.
 ## Install the DERIVA clients
 See the [Deriva Clients](./Deriva-Clients) document for installation instructions.
 
-## Upload your files with a desktop application
+## Configure the DERIVA Upload Utility (DERIVA-Upload)
+
+1. Open the DERIVA-Upload application.
+2. First time use: you will be asked to "Add server configuration now?" Click "Yes".
+
+    ![Add server configuration](images/deriva-config-screen1.png)
+
+3. In the Server Configuration dialog enter host `www.facebase.org` and Catalog ID `1`. You may optionally add a Description `FaceBase`. Click "OK"
+
+    ![Add server configuration](images/deriva-config-screen2.png)
+
+4. From the Options dialog click "OK" again.
+
+    ![Add server configuration](images/deriva-config-screen3.png)
+
+5. From the main window, click "Login" to begin you session.
+
+    ![Add server configuration](images/deriva-config-screen4.png)
+
+
+## Upload files with DERIVA Upload Utility (DERIVA-Upload)
 
 ![Upload Files Interactive](images/upload-files-interactive.png)
 
 1. Open the DERIVA-Upload application
-2. First time use: you will be asked to "Add server configuration now?"
-    - Click Yes
-    - On the dialog box click Add
-        - Enter host: `www.facebase.org`
-        - Enter description: `FaceBase`
-        - Enter Catalog ID: `1`
-        - Click OK
-    - Click OK again
-3. Click Login (upper right hand side)
+1. Click Login (upper right hand side)
     - This uses your usual FaceBase username and password
 4. Click Browse (upper right hand side)
     - Find the directory

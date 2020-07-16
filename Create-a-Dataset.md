@@ -2,24 +2,36 @@ A **dataset** represents a unit of data collected and submitted to the FaceBase 
 
 This page describes how to create a dataset record and add tags that will allow your data to be discovered in searches. 
 
-**Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _dev_ or _staging_ site for data entry.
+**Important**: make sure that you are on the [www.facebase.org](www.facebase.org) site. Do not use the _development_ or _staging_ site for data entry.
 
 ## 1. Create the Dataset record
 
 Begin your data submission by creating a Dataset record.
 
-1. Go to the [Dataset Create Form](https://www.facebase.org/chaise/recordedit/#1/isa:dataset)
-    - If you are not logged in, you will be redirected through the login flow.
+1. Find your project
+    - Follow the link here to [Projects](https://www.facebase.org/chaise/recordset/#1/isa:project)
+    - Search and find your project, then click the "View Details" icon to go to your project page.
+
+    ![Find Project](images/find-project.png)
+
+    - Make sure that you are logged in. You will see your user name in the upper right hand corner of the page if you are logged in.
+    - If you are not logged in, click the "Log In" link. After you complete the login process, you will be returned to your project page.
+    - Then look down the page to the "Dataset" subheading, and click the "Add Record" link to a form that will let you create a dataset.
+
+    ![Add Dataset](images/add-dataset.png)
+
     - You can also get to the Dataset Create Form from 'www.facebase.org' ->
     'Data Browser' -> 'Datasets' -> 'All Datasets' -> '+ Create' button.
+
     ![Create Dataset Link](images/create-dataset-link.png)
+
 2. Note that the **Record ID** number (this is the unique identifier for FaceBase datasets) will be automatically generated when you submit the form.
 3. Fill in the required fields:
     
     ![Dataset Form](images/create-dataset-form.png)
     
     - _Title_: Enter approximately one sentence of text that summarizes your data submission **in a way that is meaningful to the prospective users of the data**. Example: "Whole-genome transcriptome profiling of E13.4 Wnt1-Cre;Tgfbr2flfl by microarray of maxilla and mandible".
-    - _Project_: Choose the project the Hub created for you from the dropdown list.
+    - _Project_: Choose the project the Hub created for you from the dropdown list. (This will normally be filled in for you if you followed the first instructions above and began by finding your project record.)
     - _Released?_: Only the FaceBase data curators can change this value. Default "false". 
 
     Although the following fields are not required, we highly recommend that you use them to help users understand more about your data:

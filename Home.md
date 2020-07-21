@@ -1,12 +1,8 @@
 Welcome to the [FaceBase](www.facebase.org) data curation wiki. This is the home for documentation of the tools and procedures for data submission and curation on FaceBase.
 
-## Issue Tracker
+## Who Can Submit Data?
 
-See this [Issue Tracker](https://github.com/informatics-isi-edu/facebase-curation/issues) for reporting and tracking issues that are the responsibility of the FaceBase Hub.
-
-## Contact Us
-
-For issues or questions, please contact [FaceBase Help](mailto:help@facebase.org).
+As of Fall 2019, FaceBase is accepting data from the community. If you have not already, please review the following information on [How to Submit Data to FaceBase](https://www.facebase.org/submit/submitting-data/).
 
 ## Submitting and Curating Data
 
@@ -16,6 +12,14 @@ For issues or questions, please contact [FaceBase Help](mailto:help@facebase.org
 * [Create Experiment, Biosample, and Replicate entries](./Describe-Experiments,-Biosamples,-and-Replicates)
 * [Upload Data Files](./Upload-Files)
 * [Quality Control Rules](./Quality-Control-Rules)
+
+## Contact Us
+
+For issues or questions, please contact [FaceBase Help](mailto:help@facebase.org).
+
+## Issue Tracker
+
+See this [Issue Tracker](https://github.com/informatics-isi-edu/facebase-curation/issues) for reporting and tracking issues that are the responsibility of the FaceBase Hub.
 
 ## More Data Howtos
 

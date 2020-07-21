@@ -1,8 +1,6 @@
-### Supported experiment types
+We recommend reviewing the key concepts described here, before you begin the data submission steps.
 
-FaceBase data should be the product of or useful for craniofacial research. See the FaceBase site for the [listing of currently anticipate experiment types.](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name)) If you do not see your experiment type on the list, please [contact us](mailto:help@facebase.org) so that we can discuss the right terminology to add to the database.
-
-### Data model
+## Key Concepts
 
 ![Diagram of key concepts in FaceBase](images/erd.png)
 
@@ -18,17 +16,27 @@ If you are submitting data to FaceBase, we recommend that you begin by reviewing
 - **Enhancer (Assay)**: represents an enhancer reporter assay.
 - **Clinical (Assay)**: represents clinical assays.
 
-### Vocabulary
+## Vocabulary
 
-At present, vocabulary terms are managed by the Hub. If you cannot find a term
-you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).
+At present, vocabulary terms are managed by the Hub. These include experiment types, species, 
+age and development stages, anatomical terms, phenotypes, syndromes, gene nomenclature, and 
+others. If you cannot find a term you need in order to describe your data, please 
+[contact us](mailto:help@facebase.org).
 
-We are currently working on a major overhaul of our vocabulary terms and data structures. We will
-update this documentation when the revised vocabulary is released on the site.
+### Experiment Types
 
-### Data types
+FaceBase data should be the product of or useful for craniofacial research. See the [experiment type terminology](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name)) for a list of anticipated
+experiment types for data submissions. Again, if you do not see your experiment type on the list, please 
+[contact us](mailto:help@facebase.org) so that we can discuss the right terminology to add to the Hub.
 
-Most data files in FaceBase should be associated with a Replicate entity. If you are submitting sequencing, array, or imaging data, it must be recorded in the following classes of entities and associated with a replicate entity.
+## Data types
+
+Most experiments will produce one or more of the following types of data. We list here the types 
+and formats of data that the Hub accepts. The Hub is always open to discussing the inclusion of
+additional data types and formats, if they can be of value to craniofacial and dental research.
+We generally favor data formats that are either "open" (either as a standard or _de facto_) and for
+which free or widely used tools are available for using the data files.
+
 - Sequencing Data: "raw" sequencing data (fastq files). These must be gzipped and use the '.fastq.gz' file extension. If you use the common naming scheme to indicate the sequence read number, 'example_1.fastq.gz' or 'example_R2.fastq.gz', the system will automatically extract the read number from the file name.
 - Processed Data: data that are derived from sequencing data through a particular pipeline. Usually fastqc reports (.fastqc.tgz or .fastqc.zip), count files (.count, .tpm, .fpkm), measures in tab-separated format (.tsv), and of course alignment mapping files (.bam) and indexes (.bam.bai).
 - Track Data: data that are derived from sequencing or processed data and used in genome browsers, such as BED (.bed), bigBed (.bb), and bigWig (.bw) files.
@@ -37,10 +45,14 @@ Most data files in FaceBase should be associated with a Replicate entity. If you
 - Surface Model / Mesh Data: 3D surface models (a.k.a., "polygon mesh" files) that are generally derived from hard tissue imaging data. Currently, we only accept Wavefront OBJ format and it must be gzipped (.obj.gz). If you want these files to be visible online in the Hub's online mesh viewer, we strongly advise that you limit the size of any model (which may include more than one obj.gz mesh object) to under 10 MB. The entire model must be downloaded to the user's browser in order to view, and therefore larger models can be prohibitively time consuming to download for users on slower networks. Multiple mesh data entities can be associated with each imaging data entity. Note that _human subjects_ "mesh" files are handled through a completely separate and secure data upload process and released only under approval of our Data Access Committee (DAC).
 - Thumbnails: smaller images that give a representation of imaging data. These thumbnails are displayed online in the Hub's data browser and do not require login for users to view and therefore a good way of showing users enough about the images to encourage them to login (or signup) and download your data.  Multiple thumbnails can be associated with each imaging data entity.
 
-Finally, the site allows for an "other" or "generic" files category for the dataset. However, this is only to be used for data files that fall outside of the above categories. Please do not submit any of the above data types in this general "file" category. For example, a good use for the generic file category is a spreadsheet that gives additional measures about your imaging or sequencing experiment that are relevant across your entire dataset and are not specific to any one experiment or replicate or file.
+### Supplementary Data
+
+Finally, the Hub allows for a "supplementary data" category for each dataset. However, this is only to be used for data files that fall outside of the above categories. Please do not submit any of the above data types in this general "file" category. For example, a good use for the generic file category is a spreadsheet that gives additional measures about your imaging or sequencing experiment that are relevant across your entire dataset and are not specific to any one experiment or replicate or file.
+
+### Thumbnail Images
 
 Thumbnails can also be uploaded and displayed directly on the main page of your dataset. In order for a thumbnail to appear on the main page of your dataset, you need to reference your dataset from the thumbnail record's "dataset" field *and* you need to set the "Show On Dataset" field to "True."
 
-### References to External Data and Visualization
+## References to External Data and Visualization
 
 For some types of Datasets, such as Genome Wide Association Studies (GWAS), it may be appropriate to include references to external sources of data and visualization. For example, a GWAS study may have produced or reused genomic data submitted to dbGaP, in addition derived results would have been generated from the original data, and the derived data may have been submitted to [LocusZoom](http://locuszoom.org/) for online visualization. In cases such as these, you should enter a Dataset with a clear Description of the data and a thorough Study Design. You should provide accession numbers to data at external repositories (e.g., dbGaP) and Web references to the visualizations of your data using the `[label](url)` syntax available in the Description field; e.g., `[View results for ABC](https://example.org/to/abc)`. By following these guidelines, users of your data will be able to find your datasets on FaceBase and then navigate to the visualization interface for your data.

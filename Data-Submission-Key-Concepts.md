@@ -1,8 +1,3 @@
-
-## Data Submission Overview
-
-FaceBase uses a self-serve process for data submission.
-
 ### Who can submit data?
 
 As of Fall 2019, FaceBase is accepting data from the community. If you have not already, please review the following information on [How to Submit Data to FaceBase](https://www.facebase.org/submit/submitting-data/).
@@ -10,7 +5,7 @@ As of Fall 2019, FaceBase is accepting data from the community. If you have not 
 ### Human subjects data (controlled access data)
 
 Please see the [data access policy](https://www.facebase.org/methods/policies/) on the FaceBase site, regarding what data are classified as 'controlled access' (human subjects) data. **Do not** upload any 'controlled access' data to the FaceBase site. Instead,
-if you have controlled access data that is of interested to FaceBase, please [contact us](mailto:help@facebase.org) for special instructions for submitting human subjects data.
+if you have controlled access data that is of interested to FaceBase, please make that clear during the approval process and the Hub will provide you with special instructions for handling of human subjects data.
 
 For sequencing experiments involving human subjects data (even if your IRB classifies it as open data), you must only submit your raw sequencing data (i.e., fastq files) through the human subjects data submission protocol. However, we encourage you to submit your track data files that contain _only_ frequencies or genomic positions through the online tools for display in our genome browser.
 
@@ -18,7 +13,7 @@ If you have already deposited your data at dbGaP, or another similar repository,
 
 ### Supported experiment types
 
-FaceBase data should be the product of or useful for craniofacial research. [See the FaceBase site for the listing of currently supported experiment types.](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name))
+FaceBase data should be the product of or useful for craniofacial research. See the FaceBase site for the [listing of currently anticipate experiment types.](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name)) If you do not see your experiment type on the list, please [contact us](mailto:help@facebase.org) so that we can discuss the right terminology to add to the database.
 
 ### Data model
 

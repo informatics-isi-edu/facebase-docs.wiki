@@ -26,7 +26,7 @@ The process for submitting data will generally include the following steps (in t
 
 So once you have joined the right group and are logged in to the FaceBase Data Browser, you are ready to get started with [Creating a Dataset](./Create-a-Dataset).
 
-## Submitting human subjects data (controlled access data)
+## Submitting Human Subjects Data (Controlled Access Data)
 
 Please see the [data access policy](https://www.facebase.org/methods/policies/) on the FaceBase site, regarding what data are classified as 'controlled access' (human subjects) data. **Do not** upload any 'controlled access' data to the FaceBase site. Instead,
 if you have controlled access data that is of interested to FaceBase, please make that clear during the approval process and the Hub will provide you with special instructions for handling of human subjects data.

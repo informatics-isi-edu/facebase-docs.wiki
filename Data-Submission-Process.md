@@ -1,3 +1,4 @@
+![Data Submission Overview](images/data-submit-overview.jpg)
 
 ## Prerequisites for submitting data
 

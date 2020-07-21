@@ -1,10 +1,6 @@
-We recommend reviewing the key concepts described here, before you begin the data submission steps.
+If you are submitting data to FaceBase, we recommend that you begin by reviewing the following key concepts and relationships:
 
-## Key Concepts
-
-![Diagram of key concepts in FaceBase](images/erd.png)
-
-If you are submitting data to FaceBase, we recommend that you begin by reviewing our data model. Key concepts and relationships:
+![Diagram of key concepts in FaceBase](images/data-key-concepts.jpg)
 
 - **Project**: represents a research project (e.g., a Spoke project, R01 investigation, etc.)
 - **Person**: a directory of persons (name, email, etc.)

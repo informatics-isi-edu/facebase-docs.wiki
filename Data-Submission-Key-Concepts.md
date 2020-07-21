@@ -11,10 +11,11 @@ If you are submitting data to FaceBase, we recommend that you begin by reviewing
 
 ## Vocabulary
 
-At present, vocabulary terms are managed by the Hub. These include experiment types, species, 
+FaceBase has adopted [external, standardized "vocabulary" a.k.a. "ontology"](https://en.wikipedia.org/wiki/Ontology_(information_science))
+ for most terminology used to describe data. These include experiment types, species, 
 age and development stages, anatomical terms, phenotypes, syndromes, gene nomenclature, and 
-others. If you cannot find a term you need in order to describe your data, please 
-[contact us](mailto:help@facebase.org).
+others. Most vocabulary terms are managed by the FaceBase Hub. If you cannot find a term that 
+you need in order to describe your data, please [contact us](mailto:help@facebase.org).
 
 ### Experiment Types
 

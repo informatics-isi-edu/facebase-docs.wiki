@@ -24,7 +24,7 @@ FaceBase data should be the product of or useful for craniofacial research. See 
 experiment types for data submissions. Again, if you do not see your experiment type on the list, please 
 [contact us](mailto:help@facebase.org) so that we can discuss the right terminology to add to the Hub.
 
-## Data types
+## Data Types and Formats
 
 Most experiments will produce one or more of the following types of data. We list here the types 
 and formats of data that the Hub accepts. The Hub is always open to discussing the inclusion of

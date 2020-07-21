@@ -1,5 +1,9 @@
 ![Data Submission Overview](images/data-submit-overview.jpg)
 
+## When Should You Contact FaceBase?
+
+Consider contacting FaceBase before publishing or while your manuscript is _in preparation_ or _under review_. This is important so that you can include proper data citations to your datasets in your publications. You do not have to upload your data until your publication is _in press_, and we can still generate Digital Object Identifiers (DOIs) for your datasets while they are in preparation.
+
 ## Before You Begin
 
 If you have not submitted data _for your current project or investigation_, please make a request for review of your upcoming data submission. The request will be reviewed by a committee for FaceBase. Notification of approval to submit data to FaceBase should take no more than about 2 weeks.

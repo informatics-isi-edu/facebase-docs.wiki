@@ -1,7 +1,3 @@
-### Who can submit data?
-
-As of Fall 2019, FaceBase is accepting data from the community. If you have not already, please review the following information on [How to Submit Data to FaceBase](https://www.facebase.org/submit/submitting-data/).
-
 ### Supported experiment types
 
 FaceBase data should be the product of or useful for craniofacial research. See the FaceBase site for the [listing of currently anticipate experiment types.](https://www.facebase.org/chaise/recordset/#1/vocab:experiment_type@sort(name)) If you do not see your experiment type on the list, please [contact us](mailto:help@facebase.org) so that we can discuss the right terminology to add to the database.

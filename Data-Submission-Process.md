@@ -1,16 +1,16 @@
+![Data Submission Overview](images/data-submit-overview.jpg)
 
-## Prerequisites for submitting data
+## Before You Begin
 
-1. Use [the Data Submission form](https://isrd.wufoo.com/forms/z144eh560oootq1/) to let us know about your data for review. **Once you are approved**, the Hub will contact you and then you would follow the rest of the steps.
-2. If you haven't already, sign up for a [FaceBase user account](https://accounts.facebase.org/SignIn#step=signup).
-3. The Hub will set up a project access account for you and send you instructions for joining.
-4. Once you've joined the group, then you will need to make sure you log in before submitting data.
+If you have not submitted data _for your current project or investigation_, please make a request for review of your upcoming data submission. The request will be reviewed by a committee for FaceBase. Notification of approval to submit data to FaceBase should take no more than about 2 weeks.
+
+1. Review the page [How to Submit Data](https://www.facebase.org/submit/submitting-data/) and follow its link to the "Data Submission Form"
+2. The Hub will contact you within approximately 2 weeks with a decision on your data submission request.
+3. Upon approval, the Hub will setup a Project record on FaceBase and send you a link to create a FaceBase account (if you do not already have one) and to join your new Project.
+
+You may then begin the data submission process described next.
 
 ## Data Submission Process
-
-You must be logged in.
-
-We also recommend going over the [Key Concepts](Data-Submission-Key-Concepts).
 
 The process for submitting data will generally include the following steps (in this order):
 1. [Create a Dataset entry](./Create-a-Dataset)

@@ -1,9 +1,3 @@
----
-layout: default
-title: Exporting data to a BAG
-published: false
----
-
 
 **On this page:**
 * [1. Export options](#1-export-options)
@@ -92,13 +86,24 @@ If you haven't already signed up for a FaceBase account (ie, someone else create
 The GUI application is quick and easy to use but has fewer options than the command-line. This is fine if you just want all of the files to a local environment. For use on a remote server or to have full access to exporting options, see [3.3 Using the command line client](#33-using-the-command-line-client).
 
 To use the GUI:
-* Go to the application folder where you installed the client tools. The folder name will be "DERIVA Client Tools" and double-click the icon for **BDBag**.
-* In the Name column, use the arrows to traverse down your system directory to the folder with the BAG you downloaded (ie, your *Downloads* folder). Select the BAG zip file.
-* Click "Materialize". This will extract the folder from the zip file, download them to the same folder as the zip file and perform checksum validation to make sure there was no corruption in the transfer. The status field will indicate your progress.
-* Alternatively, you may select "Extract" to open the ZIP file, then "Fetch: All" to export all of the files without validation. If you need to validate later, you can click the icons for "Validate: Fast" and "Validate: Full"
-* If your transfer was interrupted, click "Fetch: Missing" to export any files that were not initially transferred.
 
-SCREENSHOT
+* Go to the application folder where you installed the client tools (The directory name will be "DERIVA Client Tools").  Double-click the icon for **BDBag** to open it.
+
+<img src="https://raw.githubusercontent.com/informatics-isi-edu/facebase-curation/master/wiki-images/deriva-client-tools.png" alt="export file unzipped"/>
+
+* In the Name column, use the arrows to traverse down your system directory to the folder with the BAG you downloaded (ie, your *Downloads* folder). Select the BAG zip file. The following screenshots provide a demonstration. But keep in mind that if you traverse to a folder with many files, it will take a while to scroll to the BAG file. You may want to save it in a more "shallow" location.
+
+<img src="https://raw.githubusercontent.com/informatics-isi-edu/facebase-curation/master/wiki-images/bdbag-gui.png" alt="export file unzipped" width="800"/>
+
+<img src="https://raw.githubusercontent.com/informatics-isi-edu/facebase-curation/master/wiki-images/bdbag-gui-callout.png" alt="export file unzipped" width="800"/>
+
+<img src="https://raw.githubusercontent.com/informatics-isi-edu/facebase-curation/master/wiki-images/bdbag-gui-select.png" alt="export file unzipped" width="800"/>
+
+* Click **Materialize** to extract the folder from the zip file, download them to the same folder as the zip file and perform checksum validation to make sure there was no corruption in the transfer. The status field will indicate your progress.
+
+* Alternatively, you may select **Extract** to open the ZIP file, then **Fetch: All** to export all of the files without validation. If you need to validate later, you can click **Validate: Fast** or **Validate: Full** (the latter option provides status messages of verification as it occurs).
+
+* If your transfer was interrupted, click **Fetch: Missing** to export any files that were not initially transferred.
 
 ### 3.3 Using the command line client
 

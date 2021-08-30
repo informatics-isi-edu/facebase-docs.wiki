@@ -1,3 +1,7 @@
+For complete information on downloading data from FaceBase, please see XXX.
+
+The following instructions are specific to using the Bioinformatics Pipeline.
+
 ## Bulk Download of Sequencing Data
 
 Bulk download of data from FaceBase is primarily supported by the "Export -> BAG"

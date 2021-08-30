@@ -15,7 +15,7 @@
 * [Define Surface Model](./Define-Surface-Model)
 * [Link Thumbnails to Files](./Editing:-Linking-Thumbnails-to-Files)
 * [Update Dataset Status](./Dataset-Status)
-* [Bulk Download of Files](./Bulk-Download)
+* [Exporting data for the Bioinformatics Pipeline](./Exporting-data-for-the-Bioinformatics-Pipeline)
 
 ## Tools
 

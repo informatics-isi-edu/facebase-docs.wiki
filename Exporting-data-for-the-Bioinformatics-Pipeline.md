@@ -1,4 +1,4 @@
-For complete information on downloading data from FaceBase, please see XXX.
+For complete information on downloading data from FaceBase, please see [https://www.facebase.org/help/exporting/](https://www.facebase.org/help/exporting/).
 
 The following instructions are specific to using the Bioinformatics Pipeline.
 

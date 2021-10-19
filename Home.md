@@ -26,7 +26,7 @@ See this [Issue Tracker](https://github.com/informatics-isi-edu/facebase-curatio
 * [Define Surface Model](./Define-Surface-Model)
 * [Linking Thumbnails to Files](./Editing:-Linking-Thumbnails-to-Files)
 * [Updating Dataset Status](./Dataset-Status)
-* [Bulk Download of Files](./Bulk-Download)
+* [Exporting Data Files in Bulk](./Exporting-Data-from-FaceBase)
 
 ## Working Groups
 

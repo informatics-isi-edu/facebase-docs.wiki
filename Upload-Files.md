@@ -13,7 +13,7 @@ On this page:
     * [Organize your files](#organize-your-files)
     * [Install the DERIVA clients](#install-the-deriva-clients)
     * [Uploading your files with our desktop tool (DERIVA-Upload)](#uploading-your-files-with-our-desktop-tool-deriva-upload)
-    * [Upload your files with our command-line interface](#upload-your-files-with-our-command-line-interface)
+    * [Uploading your files with our command-line interface](#uploading-your-files-with-our-command-line-interface)
     * [Uploading Single Cell RNA-seq (scRNA-seq) data](#uploading-single-cell-rna-seq-scrna-seq-data)
 * [Review the uploaded files](#review-the-uploaded-files)
 * [Visualization options](#visualization-options)
@@ -120,7 +120,7 @@ Here are the instructions for uploading using our desktop tool, DERIVA-Upload:
 
 If there are any errors, they should be reported in the status panel beneath the file listing panel.
 
-### Upload your files with our command-line interface
+### Uploading your files with our command-line interface
 
 Here are the instructions for uploading using our command-line client:
 

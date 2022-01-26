@@ -134,3 +134,16 @@ the dataset page, follow the instructions to [define surface models](./Define-Su
 
 If you uploaded genome browser track data and you want to display your tracks on the
 dataset page, go to your dataset. Find the "Genome Browser" subsection, click "Add record". In the form, select the Mapping Assembly (required). We highly recommend entering a chromosome name (`chr1`, etc.) and a start and end position -- the browser will then display by default at that loci. The user will be able to change the browser position from the default position as they desire.
+
+### Uploading Single Cell RNA-seq (scRNA-seq) data
+
+For Single Cell experiments, we encourage users to upload the following 3 types of data if available: 1) the raw sequencing files, 2) the processed files generated from a standard Single Cell pipeline like Cell Ranger and/or 3) standard Seurat files. For data within the same  Replicate, processed and Seurat files derived from given sequencing files should be given similar filenames so that users can see their relationships. When not all 3 stages of data were produced during the experiments, then the user can upload the ones that are available but currently only the Seurat files will be processed for visualization by the UCSC Cellbrowser.    
+ 
+1. The raw sequences should be uploaded to the Sequencing Data section of the Replicate and be in fastq.gz format
+2. The expression matrices, barcodes and features files should be in .mtx.gz and .tsv.gz format (e.g., matrix.mtx.gz, barcodes.tsv.gz, features.tsv.gz) and must be uploaded to the Processed Data section of the Replicate
+  * The corresponding File Type (e.g., .tsv.gz) and Mapping Assembly (e.g., mm10) must be manually selected if uploading from the browser
+  * If uploading with the Deriva Upload tool, the files must be placed under the `<dataset>`/`<replicate>`/proc/`<mapping_assembly>` folder  
+3. In order to be processed by the FaceBase Cellbrowser pipeline and visualized by the UCSC Cellbrowser, the Seurat files should be in .RData format and must be uploaded to the Processed Data section of the Replicate. 
+  * The File Type (e.g., Seurat object(v2)) and Mapping Assembly (e.g., mm10) must be manually selected if uploading from the browser
+  * If uploading with the Deriva Upload tool, the files must be placed under the `<dataset>`/`<replicate>`/proc/`<mapping_assembly>` folder 
+  * Seurat files in other formats like .rds can be uploaded to the Processed Data section but they will not be processed for visualization with the UCSC Cellbrowser.   

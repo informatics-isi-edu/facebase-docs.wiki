@@ -7,7 +7,7 @@ In general, the steps to follow are:
 
 **IMPORTANT**: Do NOT upload _Human Subjects_ data using the procedures described below. Human subjects data are uploaded to FaceBase using a different procedure. Please contact [FaceBase Help](mailto:help@facebase.org) for more information.
 
-On this page:
+**On this page:**
 * [Uploading from the browser](#uploading-from-the-browser)
 * [Uploading using our tools](#uploading-using-our-tools)
     * [Organize your files](#organize-your-files)
